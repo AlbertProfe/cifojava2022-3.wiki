@@ -3,6 +3,7 @@ Welcome to the cifojava2022-3 wiki!
 ## Spring Boot Library
 
 * Preliminary works:
+  * Create project on [Spring Iniit](https://start.spring.io/)
   * [Images](https://drive.google.com/drive/folders/1H054CjFFY5EIHlBP7T08s2HilS8RnnHR?usp=sharing)
   * [Lombok](https://projectlombok.org/) to make entities simplier
   * [Java-Faker](https://github.com/DiUS/java-faker) to create entities
