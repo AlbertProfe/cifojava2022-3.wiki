@@ -19,3 +19,4 @@ Welcome to the cifojava2022-3 wiki!
 - Command Line Runner with methods to test
 - Postman to test API REST
 - @RestController, @Service, @CRUDrepository, @Component
+- Application.properties
