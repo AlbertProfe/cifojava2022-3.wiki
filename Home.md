@@ -40,3 +40,9 @@ Welcome to the cifojava2022-3 wiki!
 - Base project:
   - Library2
   - Two/Three entities related `@ManyToMany`, that is, `n:m` 
+
+## Spring Boot Library4
+
+- Base project:
+  - Library3
+  - Inherence and Interficies
