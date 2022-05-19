@@ -18,5 +18,6 @@ Welcome to the cifojava2022-3 wiki!
 - DATABASE H2
 - Command Line Runner with methods to test
 - Postman to test API REST
-- @RestController, @Service, @CRUDrepository, @Component
+- @Entity. @RestController, @Service, @CRUDrepository, @Component
 - Application.properties
+- POM
