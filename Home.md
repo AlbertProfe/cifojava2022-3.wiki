@@ -33,4 +33,10 @@ Welcome to the cifojava2022-3 wiki!
 
 - Base project:
   - Library1
-  - Two entities relatecd` @OneToMany`, that is, `1:n` 
+  - Two entities related `@OneToMany`, that is, `1:n` 
+
+## Spring Boot Library3
+
+- Base project:
+  - Library2
+  - Two/Three entities related `@ManyToMany`, that is, `n:m` 
