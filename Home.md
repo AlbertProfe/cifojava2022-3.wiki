@@ -18,7 +18,7 @@ Welcome to the cifojava2022-3 wiki!
   - API REST **Read** CRUD
   - DATABASE H2
   - Command Line Runner with methods to test
-  - Postman to test API REST
+  - Postman to test API REST, [Postman web](https://www.postman.com/)
   - @Entity. @RestController, @Service, @CRUDrepository, @Component
   - Application.properties
   - POM
@@ -26,6 +26,7 @@ Welcome to the cifojava2022-3 wiki!
 * [version 1.1](https://github.com/AlbertProfe/cifojava2022-3/tree/881e0def7ef4b6b3d7d4fb56c373d96d77a79d63) : CRUD add `operation Create`
 * [version 1.2](https://github.com/AlbertProfe/cifojava2022-3/tree/881e0def7ef4b6b3d7d4fb56c373d96d77a79d63) : CRUD add `operation Delete`
 * [version 1.3](https://github.com/AlbertProfe/cifojava2022-3/tree/881e0def7ef4b6b3d7d4fb56c373d96d77a79d63) : CRUD add `operation Update`
+* [version 1.4](https://github.com/AlbertProfe/cifojava2022-3/tree/881e0def7ef4b6b3d7d4fb56c373d96d77a79d63) : add `Swagger` to project, [swagger web](https://swagger.io/tools/swaggerhub/)
 
 
 
