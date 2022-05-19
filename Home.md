@@ -14,11 +14,12 @@ Welcome to the cifojava2022-3 wiki!
 
 ## Spring Boot Library1
 
-- API REST **Read** CRUD
-- DATABASE H2
-- Command Line Runner with methods to test
-- Postman to test API REST
-- @Entity. @RestController, @Service, @CRUDrepository, @Component
-- Application.properties
-- POM
-* [version 1.0](https://github.com/AlbertProfe/cifojava2022-3/tree/881e0def7ef4b6b3d7d4fb56c373d96d77a79d63): CRUD just Read
+- Base project:
+  - API REST **Read** CRUD
+  - DATABASE H2
+  - Command Line Runner with methods to test
+  - Postman to test API REST
+  - @Entity. @RestController, @Service, @CRUDrepository, @Component
+  - Application.properties
+  - POM
+* [version 1.0](https://github.com/AlbertProfe/cifojava2022-3/tree/881e0def7ef4b6b3d7d4fb56c373d96d77a79d63) : CRUD just Read
