@@ -22,4 +22,7 @@ Welcome to the cifojava2022-3 wiki!
   - @Entity. @RestController, @Service, @CRUDrepository, @Component
   - Application.properties
   - POM
-* [version 1.0](https://github.com/AlbertProfe/cifojava2022-3/tree/881e0def7ef4b6b3d7d4fb56c373d96d77a79d63) : CRUD just Read
+* [version 1.0](https://github.com/AlbertProfe/cifojava2022-3/tree/881e0def7ef4b6b3d7d4fb56c373d96d77a79d63) : CRUD just `operation Read`
+* [version 1.1](https://github.com/AlbertProfe/cifojava2022-3/tree/881e0def7ef4b6b3d7d4fb56c373d96d77a79d63) : CRUD just `operation Create`
+* [version 1.2](https://github.com/AlbertProfe/cifojava2022-3/tree/881e0def7ef4b6b3d7d4fb56c373d96d77a79d63) : CRUD just `operation Delete`
+* [version 1.3](https://github.com/AlbertProfe/cifojava2022-3/tree/881e0def7ef4b6b3d7d4fb56c373d96d77a79d63) : CRUD just `operation Update`
