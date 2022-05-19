@@ -26,3 +26,11 @@ Welcome to the cifojava2022-3 wiki!
 * [version 1.1](https://github.com/AlbertProfe/cifojava2022-3/tree/881e0def7ef4b6b3d7d4fb56c373d96d77a79d63) : CRUD add `operation Create`
 * [version 1.2](https://github.com/AlbertProfe/cifojava2022-3/tree/881e0def7ef4b6b3d7d4fb56c373d96d77a79d63) : CRUD add `operation Delete`
 * [version 1.3](https://github.com/AlbertProfe/cifojava2022-3/tree/881e0def7ef4b6b3d7d4fb56c373d96d77a79d63) : CRUD add `operation Update`
+
+
+
+## Spring Boot Library2
+
+- Base project:
+  - Library1
+  - Two entities relatecd` @OneToMany`, that is, `1:n` 
