@@ -13,3 +13,9 @@ Welcome to the cifojava2022-3 wiki!
 * [version 1.0](https://github.com/AlbertProfe/cifojava2022-3/tree/d9af131064c4c47ef9797c09e53cbc6b48023746): spring boot executions, api REST and web
 
 ## Spring Boot Library1
+
+- API REST **Read** CRUD
+- DATABASE H2
+- Command Line Runner with methods to test
+- Postman to test API REST
+- @CRestController, @Service, @CRUDrepository, @Component
