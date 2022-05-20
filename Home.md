@@ -19,13 +19,15 @@ Welcome to the cifojava2022-3 wiki!
 ## Library1
 
 - Base project:
+  - POM
   - API REST **Read** CRUD
   - DataBase H2
+  - Application.properties
   - Command Line Runner with methods to test
   - Postman to test API REST, [Postman web](https://www.postman.com/)
-  - @Entity. @RestController, @Service, @CrudRepository, @Component
-  - Application.properties
-  - POM
+  - @Entity, @RestController, @Service, @CrudRepository JPA 2.0, @Component
+
+
 * [version 1.0](https://github.com/AlbertProfe/cifojava2022-3/tree/881e0def7ef4b6b3d7d4fb56c373d96d77a79d63) : CRUD just `operation Read`
 * [version 1.1](https://github.com/AlbertProfe/cifojava2022-3/tree/881e0def7ef4b6b3d7d4fb56c373d96d77a79d63) : CRUD add `operation Create`
 * [version 1.2](https://github.com/AlbertProfe/cifojava2022-3/tree/881e0def7ef4b6b3d7d4fb56c373d96d77a79d63) : CRUD add `operation Delete`
