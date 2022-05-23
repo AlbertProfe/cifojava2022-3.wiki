@@ -26,6 +26,15 @@ Welcome to the cifojava2022-3 wiki!
   - Command Line Runner with methods to test
   - Postman to test API REST, [Postman web](https://www.postman.com/)
   - @Entity, @RestController, @Service, @CrudRepository JPA 2.0, @Component
+- New tools:
+  - All `CRUD` operations: Create, Read, Update, Delete
+    - [Interface CrudRepository<T,ID>](https://docs.spring.io/spring-data/commons/docs/current/api/org/springframework/data/repository/CrudRepository.html) 
+  - [Defining Query Methods](https://docs.spring.io/spring-data/jpa/docs/current/reference/html/#repositories.query-methods.details):
+    - By **deriving** the query from the method name directly.
+    - By using a manually defined query. 
+  - Optional [container](https://docs.oracle.com/javase/8/docs/api/java/util/Optional.html): A container object which may or may not contain a non-null value. If a value is present, isPresent() will return true and get() will return the value.
+  - ResponseEntity: [Extension](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/http/ResponseEntity.html) of [HttpEntity](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/http/HttpEntity.html) that adds an [HttpStatus](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/http/HttpStatus.html) status code. Used in RestTemplate as well as in @Controller methods.
+  - Annotations: 
 
 
 * [version 1.0](https://github.com/AlbertProfe/cifojava2022-3/tree/881e0def7ef4b6b3d7d4fb56c373d96d77a79d63) : CRUD `operation Read`, `operation Create`
