@@ -23,6 +23,7 @@ Welcome to the cifojava2022-3 wiki!
     - By **deriving** the query from the method name directly.
     - By using a manually defined query. 
   - `Optional` [container](https://docs.oracle.com/javase/8/docs/api/java/util/Optional.html): A container object which may or may not contain a non-null value. _If a value is present_, `isPresent()` will return **true** and `get()` will return the **value**.
+    - 
   - `ResponseEntity`: [Extension](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/http/ResponseEntity.html) of [HttpEntity](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/http/HttpEntity.html) that adds an [HttpStatus](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/http/HttpStatus.html) **status code**. Used in `RestTemplate` as well as in `@Controller` methods.
   - `Annotations`: 
      - @RestController
