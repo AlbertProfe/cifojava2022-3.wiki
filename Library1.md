@@ -32,7 +32,7 @@ Welcome to the cifojava2022-3 wiki!
      - @GetMapping("books")
      - @PostMapping(path = "addBook", consumes = "application/json" )
      - @RequestBody Book book
-     - @DeleteMapping ("/deleteBook/{id}") 
+     - @DeleteMapping ("/deleteBook")
      - @PathVariable Long id
      - @PostMapping("/replaceBook/{id}")
   - Endpoints:
