@@ -56,6 +56,7 @@ Welcome to the cifojava2022-3 wiki!
 * [version 1.2](https://github.com/AlbertProfe/cifojava2022-3/tree/debb107da18650d0c67bf552c26716a684088db2) : CRUD `operation Delete`, `Optional`, `ResponseEntity` and others
     * @DeleteMapping("deleteBook")
     * @RequestParam Long id
+    * `ResponseEntity.accepted().body(bookFound.get()); `
 * [version 1.3](https://github.com/AlbertProfe/cifojava2022-3/tree/c0be8170c73e4a70141ab06e833ce093d02c9e72) : CRUD `operation Update`, `Optional`, `ResponseEntity` with `Headers` and others
    *  @PutMapping("/updateBook/{id}")
    *  @PathVariable Long id
