@@ -53,8 +53,11 @@ Welcome to the cifojava2022-3 wiki!
   * `Optional` Container
   * @RequestBody **Book book**
   * @PostMapping(path="addBook", consumes = "**application/JSON**") and others
-* [version 1.2]() : CRUD `operation Delete`, `operation Update`, `Optional`, `ResponseEntity` and others
-* [version 1.3]() : add `Swagger` to project, [swagger web](https://swagger.io/tools/swaggerhub/)
+* [version 1.2]() : CRUD `operation Delete`, `Optional`, `ResponseEntity` and others
+    * @DeleteMapping("deleteBook")
+    * @RequestParam Long id
+* [version 1.3]() : CRUD `operation Update`, `Optional`, `ResponseEntity` with `Headers` and others
+* [version 1.4]() : add `Swagger` to project, [swagger web](https://swagger.io/tools/swaggerhub/)
 
 
 
