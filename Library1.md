@@ -42,6 +42,9 @@ Welcome to the cifojava2022-3 wiki!
     - POST: http://localhost:8080/api/addBook
 
      ![Post](https://drive.google.com/uc?id=1D10FvnbrS4hFCorwDO5BmDp7X8jLawVD)
+    - DELETE: http://localhost:8080/api/deleteBook?id=89
+
+     ![Delete](https://drive.google.com/uc?id=15bt31pHLJQr7_dxdjLdO17DLoF8iKzp1)
 
 ## Versions 
 
