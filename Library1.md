@@ -35,6 +35,10 @@ Welcome to the cifojava2022-3 wiki!
      - @DeleteMapping ("/deleteBook")
      - @PathVariable Long id
      - @PostMapping("/replaceBook/{id}")
+  - Operations CRUD:
+    - CRUD: 
+
+     ![Crud](https://drive.google.com/uc?id=1gLzoF-F2RaWxdukWzmvB38QD_iPYLphl) 
   - Endpoints:
     - GET: http://localhost:8080/api/books
 
