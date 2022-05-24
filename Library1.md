@@ -56,6 +56,7 @@ Welcome to the cifojava2022-3 wiki!
 ## Versions 
 
 * [version 1.0](https://github.com/AlbertProfe/cifojava2022-3/tree/881e0def7ef4b6b3d7d4fb56c373d96d77a79d63) : CRUD `operation Read`, basic project
+
 * [version 1.1](https://github.com/AlbertProfe/cifojava2022-3/tree/4a284d0a830a5cc16f6ece747442b585db8b8c90) : CRUD `operation Create`
   * `Optional` Container
   * @RequestBody **Book book**
@@ -64,10 +65,12 @@ Welcome to the cifojava2022-3 wiki!
     * @DeleteMapping("deleteBook")
     * @RequestParam Long id
     * `ResponseEntity.accepted().body(bookFound.get()); `
+
 * [version 1.3](https://github.com/AlbertProfe/cifojava2022-3/tree/c0be8170c73e4a70141ab06e833ce093d02c9e72) : CRUD `operation Update` title, `Optional`, `ResponseEntity` with `Headers` and others
    *  @PutMapping("/updateBook/{id}")
    *  @PathVariable Long id
    *  `HttpHeaders headers = new HttpHeaders();`
+
 * [version 1.4]() : add `Swagger` to project, [swagger web](https://swagger.io/tools/swaggerhub/) and **refactor**
 
 
