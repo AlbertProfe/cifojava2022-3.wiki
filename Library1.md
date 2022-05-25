@@ -75,30 +75,30 @@ Welcome to the cifojava2022-3 wiki!
   * [URL swagger](http://localhost:8080/swagger-ui.html)
   * Java Version and dependencies 
 
-           `<properties>`
-             `<java.version>11</java.version>`
-           `</properties>`
+>             <properties>
+>             <java.version>11</java.version>
+>             </properties>
 
-           `</dependency>`
-           `<!-- https://mvnrepository.com/artifact/io.springfox/springfox-swagger2 -->`
-            `<dependency>`
-	    `<groupId>io.springfox</groupId>`
-	    `<artifactId>springfox-swagger2</artifactId>`
-	    `<version>2.9.2</version>`
-            `</dependency>`
+>           
+>             <!-- https://mvnrepository.com/artifact/io.springfox/springfox-swagger2 -->
+>             <dependency>
+> 	      <groupId>io.springfox</groupId>
+> 	      <artifactId>springfox-swagger2</artifactId>
+> 	      <version>2.9.2</version>
+>             </dependency>
 
-            `<!-- https://mvnrepository.com/artifact/io.springfox/springfox-swagger-ui -->`
-            `<dependency>`
-	    `<groupId>io.springfox</groupId>`
-	    `<artifactId>springfox-swagger-ui</artifactId>`
-	    `<version>2.9.2</version>`
-            `</dependency>`
+>             <!-- https://mvnrepository.com/artifact/io.springfox/springfox-swagger-ui -->
+>             <dependency>
+> 	      <groupId>io.springfox</groupId>
+> 	      <artifactId>springfox-swagger-ui</artifactId>
+> 	      <version>2.9.2</version>
+>             </dependency>
 
 
   * Annotation: @EnableSwagger2 in Main
   * application.properties:
 
-             `spring.mvc.pathmatch.matching-strategy=ant-path-matcher `
+             > spring.mvc.pathmatch.matching-strategy=ant-path-matcher
 
   * java class config:
 
