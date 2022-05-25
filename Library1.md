@@ -71,7 +71,60 @@ Welcome to the cifojava2022-3 wiki!
    *  @PathVariable Long id
    *  `HttpHeaders headers = new HttpHeaders();`
 
-* [version 1.4]() : add `Swagger` to project, [swagger web](https://swagger.io/tools/swaggerhub/) and **refactor**
+* [version 1.4](https://github.com/AlbertProfe/cifojava2022-3/tree/e8c7e40473ce8d5bb21811746e35cc70e0a96c33) : add `Swagger` to project, [swagger web](https://swagger.io/tools/swaggerhub/) and **refactor**
+  * [URL swagger](http://localhost:8080/swagger-ui.html)
+  * Java Version and dependencies 
+
+           `<properties>`
+             `<java.version>11</java.version>`
+           `</properties>`
+
+           `</dependency>`
+           `<!-- https://mvnrepository.com/artifact/io.springfox/springfox-swagger2 -->`
+            `<dependency>`
+	    `<groupId>io.springfox</groupId>`
+	    `<artifactId>springfox-swagger2</artifactId>`
+	    `<version>2.9.2</version>`
+            `</dependency>`
+
+            `<!-- https://mvnrepository.com/artifact/io.springfox/springfox-swagger-ui -->`
+            `<dependency>`
+	    `<groupId>io.springfox</groupId>`
+	    `<artifactId>springfox-swagger-ui</artifactId>`
+	    `<version>2.9.2</version>`
+            `</dependency>`
+
+
+  * Annotation: @EnableSwagger2 in Main
+  * application.properties:
+
+             `spring.mvc.pathmatch.matching-strategy=ant-path-matcher `
+
+  * java class config:
+
+`package io.company.library;`
+
+
+`import org.springframework.context.annotation.Bean;`
+`import org.springframework.context.annotation.Configuration;`
+`import springfox.documentation.builders.PathSelectors;`
+`import springfox.documentation.builders.RequestHandlerSelectors;`
+`import springfox.documentation.spi.DocumentationType;`
+`import springfox.documentation.spring.web.plugins.Docket;`
+`import springfox.documentation.swagger2.annotations.EnableSwagger2;`
+
+`@EnableSwagger2`
+`@Configuration`
+`public class SpringFoxConfig {`
+
+    `@Bean`
+    `public Docket api() {`
+        `return new Docket(DocumentationType.SWAGGER_2).select().apis(RequestHandlerSelectors.any())`
+                `.paths(PathSelectors.any()).build();`
+    `}`
+`}`
+
+
 
 
 
