@@ -76,22 +76,22 @@ Welcome to the cifojava2022-3 wiki!
   * Java Version and dependencies 
 
 >             <properties>
->             <java.version>11</java.version>
+>                        <java.version>11</java.version>
 >             </properties>
 
 >           
 >             <!-- https://mvnrepository.com/artifact/io.springfox/springfox-swagger2 -->
 >             <dependency>
-> 	      <groupId>io.springfox</groupId>
-> 	      <artifactId>springfox-swagger2</artifactId>
-> 	      <version>2.9.2</version>
+> 	                 <groupId>io.springfox</groupId>
+> 	                 <artifactId>springfox-swagger2</artifactId>
+> 	                 <version>2.9.2</version>
 >             </dependency>
 
 >             <!-- https://mvnrepository.com/artifact/io.springfox/springfox-swagger-ui -->
 >             <dependency>
-> 	      <groupId>io.springfox</groupId>
-> 	      <artifactId>springfox-swagger-ui</artifactId>
-> 	      <version>2.9.2</version>
+> 	                <groupId>io.springfox</groupId>
+> 	                <artifactId>springfox-swagger-ui</artifactId>
+> 	                <version>2.9.2</version>
 >             </dependency>
 
 
