@@ -23,9 +23,9 @@ Welcome to the cifojava2022-3 wiki!
     - @ManyToMany
     - @JoinColumn
    - [JUnit Jupiter](https://junit.org/junit5/) to test
-     - ItellJIdea plug-in JUnit in action
+     - ItellJIdea plug-in JUnit in action :
 
-       ![JUnit Jupiter](https://drive.google.com/uc?id=1iodXoOUfc7wkK-oeYJGt4PjKr7ps_M-3) : 
+       ![JUnit Jupiter](https://drive.google.com/uc?id=1iodXoOUfc7wkK-oeYJGt4PjKr7ps_M-3)
      - Maven Dependency: [link junit-jupiter-api/5.9.0-M1](https://mvnrepository.com/artifact/org.junit.jupiter/junit-jupiter-api/5.9.0-M1)
 
                 `<!-- https://mvnrepository.com/artifact/org.junit.jupiter/junit-jupiter-api -->`
