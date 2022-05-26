@@ -16,8 +16,14 @@ Welcome to the cifojava2022-3 wiki!
 ## New tools
 
   - `Author` @Entity
+  - `1:n` relationship: unidrectional or bidirectional
   - Annotations:
     - @OneToMany  
     - @ManyToMany
     - @JoinColumn
       
+## Versions
+
+[version 1.0]() : basic project:
+ -  Author and Book @Entity wiht basic CRUD operations (Read and Create)
+ - without assigning `Author <1:n> Book`
