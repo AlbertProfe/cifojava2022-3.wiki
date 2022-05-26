@@ -44,8 +44,8 @@ Welcome to the cifojava2022-3 wiki!
   - without assigning `Author <1:n> Book`
   - ~~**bug** : `dob` parsing wrong to H2-DB~~ => just a typo _dof_ instead of _dob_ in `constructor`
   - **BE CAREFUL** : 
-      - infinite recuresion is running so ... `@Jsonignore` besides `@ManyToOne` 
-      - also in `toString` so write it without `author`
+      - infinite recuresion is running so ... `@Jsonignore` besides `@ManyToOne` [(1)](https://stackoverflow.com/questions/17445657/hibernate-onetomany-java-lang-stackoverflowerror)
+      - also in `toString` so write it without `author` [(2)](https://github.com/projectlombok/lombok/issues/2255)
 
 - [version 1.1]() : test JUnit and Swagger assign `Book > Autor` and `Author > Book`
 - [version 1.2]() : refactor and ddd (domains) 
