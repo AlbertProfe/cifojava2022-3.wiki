@@ -47,5 +47,5 @@ Welcome to the cifojava2022-3 wiki!
       - infinite recuresion is running so ... `@Jsonignore` besides `@ManyToOne` 
       - also in `toString` so write it without `author`
 
-- [version 1.1]() : test assign `Book > Autor` and `Author > Book`
+- [version 1.1]() : test JUnit and Swagger assign `Book > Autor` and `Author > Book`
 - [version 1.2]() : refactor and ddd (domains) 
