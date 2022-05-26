@@ -3,7 +3,7 @@ Welcome to the cifojava2022-3 wiki!
 # Spring Boot Projects
 
 ## Basic Spring Boot project
-### Library
+### Library0
 
 * Preliminary works:
   * Create project on [Spring Init](https://start.spring.io/)
