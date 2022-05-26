@@ -13,6 +13,7 @@ Welcome to the cifojava2022-3 wiki!
 |  Library6  | Client-Web | ThymeLeaf Web Project `RestTemplate` (data from API Rest) | [To-do]() |
 |  Library7  | Server-Rest | `MongoDB` Spring Boot Project with API Rest | [To-do]() |
 |  Library8  | Server-Web | `Websockets` Spring Boot Project with JS Web-Client | [To-do]() |
+|  Library9  | Server-GraphQL | `GraphQL` Spring Boot Project with PlayGround | [To-do]() |
 
 
 ## (0) Basic Spring Boot project
@@ -100,4 +101,9 @@ Welcome to the cifojava2022-3 wiki!
   - WebSocket
   - STOMP Web-Client JS
   
-  
+ ## (9) `GraphQL` Spring Boot Project with PlayGround
+### Library9
+
+- Base project:
+  - Library3
+  - GraphQL
