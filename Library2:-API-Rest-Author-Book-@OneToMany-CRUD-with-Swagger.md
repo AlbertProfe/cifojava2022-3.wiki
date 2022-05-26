@@ -23,7 +23,9 @@ Welcome to the cifojava2022-3 wiki!
     - @ManyToMany
     - @JoinColumn
    - [JUnit Jupier](https://junit.org/junit5/) to test
+     - ![JUnit Jupier](https://drive.google.com/uc?id=1iodXoOUfc7wkK-oeYJGt4PjKr7ps_M-3)
      - Maven Dependency
+
                 `<!-- https://mvnrepository.com/artifact/org.junit.jupiter/junit-jupiter-api -->`
                        `<dependency>`
                        `<groupId>org.junit.jupiter</groupId>`
