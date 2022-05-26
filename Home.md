@@ -4,14 +4,16 @@ Welcome to the cifojava2022-3 wiki!
 
 | Name | Type | Description | Link |
 | ------------- | ------------- | ------------- | ------------- 
-|  Library0  | Server | Basic Spring Boot Project  | [Done](https://github.com/AlbertProfe/cifojava2022-3/wiki#0-basic-spring-boot-project) |
-|  Library1  | Server-Rest | API Rest Book `CRUD` with Postman/Swagger  | [Done](https://github.com/AlbertProfe/cifojava2022-3/wiki/Library1:-API-Rest-Book-CRUD-with-Postman-Swagger) |
+|  Library0  | Server | Basic Spring Boot Project | [Done](https://github.com/AlbertProfe/cifojava2022-3/wiki#0-basic-spring-boot-project) |
+|  Library1  | Server-Rest | API Rest Book `CRUD` with Postman/Swagger| [Done](https://github.com/AlbertProfe/cifojava2022-3/wiki/Library1:-API-Rest-Book-CRUD-with-Postman-Swagger) |
 |  Library2  | Server-Rest | API Rest Author-Book `@OneToMany` `CRUD` with Swagger  | [Done](https://github.com/AlbertProfe/cifojava2022-3/wiki/Library2:-API-Rest-Author-Book-@OneToMany-CRUD-with-Swagger) |
-|  Library3  | Server-Rest | API Rest Library-Book `@ManyToMany` `CRUD` with Swagger  | [To-do]() |
-|  Library4  | Server-Rest | API Rest Library-Book-Author `@ManyToMany` `@OneToMany` `CRUD` with Swagger and Inherence  | [To-do]() |
-|  Library5  | Server-Web | `ThymeLeaf` Web Project  | [To-do]() |
-|  Library6  | Client-Web | ThymeLeaf Web Project `RestTemplate` (data from API Rest)  | [To-do]() |
-|  Library7  | Server-Rest | `MongoDB` Spring Boot Project with API Rest  | [To-do]() |
+|  Library3  | Server-Rest | API Rest Library-Book `@ManyToMany` `CRUD` with Swagger | [To-do]() |
+|  Library4  | Server-Rest | API Rest Library-Book-Author `@ManyToMany` `@OneToMany` `CRUD` with Swagger and Inherence | [To-do]() |
+|  Library5  | Server-Web | `ThymeLeaf` Web Project | [To-do]() |
+|  Library6  | Client-Web | ThymeLeaf Web Project `RestTemplate` (data from API Rest) | [To-do]() |
+|  Library7  | Server-Rest | `MongoDB` Spring Boot Project with API Rest | [To-do]() |
+|  Library8  | Server-Web | `Websockets` Spring Boot Project with JS Web-Client | [To-do]() |
+
 
 ## (0) Basic Spring Boot project
 ### Library0
@@ -89,4 +91,13 @@ Welcome to the cifojava2022-3 wiki!
   - Library3
   - MongoCrud
   - @RestController
+
+## (8) `Websockets` Spring Boot Project with JS Web-Client
+### Library8
+
+- Base project:
+  - Library3
+  - WebSocket
+  - STOMP Web-Client JS
+  
   
