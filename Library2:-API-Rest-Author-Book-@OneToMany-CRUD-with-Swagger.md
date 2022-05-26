@@ -24,6 +24,6 @@ Welcome to the cifojava2022-3 wiki!
       
 ## Versions
 
-[version 1.0]() : basic project:
+[version 1.0](https://github.com/AlbertProfe/cifojava2022-3/tree/87b651b003f73365f9c8ecadfc81ac3740b40d03) : basic project:
  -  Author and Book @Entity wiht basic CRUD operations (Read and Create)
  - without assigning `Author <1:n> Book`
