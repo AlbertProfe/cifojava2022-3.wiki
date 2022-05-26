@@ -22,7 +22,16 @@ Welcome to the cifojava2022-3 wiki!
     - @OneToMany  
     - @ManyToMany
     - @JoinColumn
-   - JUnit to test  
+   - [JUnit Jupier](https://junit.org/junit5/) to test
+     - Maven Dependency
+                `<!-- https://mvnrepository.com/artifact/org.junit.jupiter/junit-jupiter-api -->`
+                       `<dependency>`
+                       `<groupId>org.junit.jupiter</groupId>`
+                       `<artifactId>junit-jupiter-api</artifactId>`
+                       `<version>5.9.0-M1</version>`
+                       `<scope>test</scope>`
+                `</dependency>`
+
 ## Versions
 
 - [version 1.0](https://github.com/AlbertProfe/cifojava2022-3/tree/87b651b003f73365f9c8ecadfc81ac3740b40d03) : basic project:
