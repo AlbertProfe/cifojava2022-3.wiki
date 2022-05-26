@@ -2,7 +2,8 @@ Welcome to the cifojava2022-3 wiki!
 
 # Spring Boot Projects
 
-## Library
+## Basic Spring Boot project
+### Library
 
 * Preliminary works:
   * Create project on [Spring Init](https://start.spring.io/)
@@ -16,7 +17,8 @@ Welcome to the cifojava2022-3 wiki!
   * `@RestController` and `@Controller` to publish JSON data and an HTML web with _Thymeleaf_
 * [version 1.0](https://github.com/AlbertProfe/cifojava2022-3/tree/d9af131064c4c47ef9797c09e53cbc6b48023746) : spring boot executions, api REST and web
 
-## Library1
+## API Rest Book `CRUD` with Postman/Swagger
+### Library1
 
 - Base project:
   - POM
@@ -29,21 +31,25 @@ Welcome to the cifojava2022-3 wiki!
 
 
 
-
-## Library2
+## API Rest Author-Book `@OneToMany` `CRUD` with Swagger
+### Library2
 
 - Base project:
   - Library1
   - Two entities related `@OneToMany`, that is, `1:n` 
 
-## Library3
+## API Rest Library-Book `@ManyToMany` `CRUD` with Swagger
+### Library3
 
 - Base project:
   - Library2
   - Two/Three entities related `@ManyToMany`, that is, `n:m` 
 
-## Library4
+## API Rest Library-Book-Author `@ManyToMany` `@OneToMany` `CRUD` with Swagger and Inherence
+### Library4
 
 - Base project:
   - Library3
   - Inherence and Interficies
+  - Audit
+  - JavaFaker  
