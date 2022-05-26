@@ -54,7 +54,7 @@ Welcome to the cifojava2022-3 wiki!
   - Audit
   - JavaFaker  
 
-## (5) ThymeLeaf Web Project
+## (5) `ThymeLeaf` Web Project
 ### Library5
 
 - Base project:
@@ -62,7 +62,7 @@ Welcome to the cifojava2022-3 wiki!
   - Templates html Thymeleaf
   - @Controller instead of @RestController
   
-## (6) ThymeLeaf Web Project RestTemplate (data from API Rest)
+## (6) ThymeLeaf Web Project `RestTemplate` (data from API Rest)
 ### Library6
 
 - Base project:
