@@ -53,3 +53,21 @@ Welcome to the cifojava2022-3 wiki!
   - Inherence and Interficies
   - Audit
   - JavaFaker  
+
+## ThymeLeaf Web Project
+### Library5
+
+- Base project:
+  - Library3
+  - Templates html Thymeleaf
+  - @Controller instead of @RestController
+  
+## ThymeLeaf Web Project RestTemplate (data from API Rest)
+### Library6
+
+- Base project:
+  - Library3
+  - Templates html Thymeleaf
+  - @Controller instead of @RestController
+  - @Service: RestTemplate 
+  
