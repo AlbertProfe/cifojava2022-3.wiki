@@ -7,10 +7,17 @@ Welcome to the cifojava2022-3 wiki!
 - Base project:
   - POM
   - API REST Book
-  - DataBase H2: Library2
+  - DataBase H2: `Library2`
   - Application.properties
   - Command Line Runner with methods to test
-  - Swagger
+  - Swagger: [URL swagger](http://localhost:8080/swagger-ui.html) : http://localhost:8080/swagger-ui.html
   - @Entity, @RestController, @Service, @CrudRepository JPA 2.0, @Component
 
 ## New tools
+
+  - `Author` @Entity
+  - Annotations:
+    - @OneToMany  
+    - @ManyToMany
+    - @JoinColumn
+      
