@@ -2,7 +2,7 @@ Welcome to the cifojava2022-3 wiki!
 
 # Spring Boot Projects
 
-## Basic Spring Boot project
+## (0) Basic Spring Boot project
 ### Library0
 
 * Preliminary works:
@@ -17,7 +17,7 @@ Welcome to the cifojava2022-3 wiki!
   * `@RestController` and `@Controller` to publish JSON data and an HTML web with _Thymeleaf_
 * [version 1.0](https://github.com/AlbertProfe/cifojava2022-3/tree/d9af131064c4c47ef9797c09e53cbc6b48023746) : spring boot executions, api REST and web
 
-## API Rest Book `CRUD` with Postman/Swagger
+## (1) API Rest Book `CRUD` with Postman/Swagger
 ### Library1
 
 - Base project:
@@ -31,21 +31,21 @@ Welcome to the cifojava2022-3 wiki!
 
 
 
-## API Rest Author-Book `@OneToMany` `CRUD` with Swagger
+## (2) API Rest Author-Book `@OneToMany` `CRUD` with Swagger
 ### Library2
 
 - Base project:
   - Library1
   - Two entities related `@OneToMany`, that is, `1:n` 
 
-## API Rest Library-Book `@ManyToMany` `CRUD` with Swagger
+## (3) API Rest Library-Book `@ManyToMany` `CRUD` with Swagger
 ### Library3
 
 - Base project:
   - Library2
   - Two/Three entities related `@ManyToMany`, that is, `n:m` 
 
-## API Rest Library-Book-Author `@ManyToMany` `@OneToMany` `CRUD` with Swagger and Inherence
+## (4) API Rest Library-Book-Author `@ManyToMany` `@OneToMany` `CRUD` with Swagger and Inherence
 ### Library4
 
 - Base project:
@@ -54,7 +54,7 @@ Welcome to the cifojava2022-3 wiki!
   - Audit
   - JavaFaker  
 
-## ThymeLeaf Web Project
+## (5) ThymeLeaf Web Project
 ### Library5
 
 - Base project:
@@ -62,7 +62,7 @@ Welcome to the cifojava2022-3 wiki!
   - Templates html Thymeleaf
   - @Controller instead of @RestController
   
-## ThymeLeaf Web Project RestTemplate (data from API Rest)
+## (6) ThymeLeaf Web Project RestTemplate (data from API Rest)
 ### Library6
 
 - Base project:
