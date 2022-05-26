@@ -22,7 +22,7 @@ Welcome to the cifojava2022-3 wiki!
     - @OneToMany  
     - @ManyToMany
     - @JoinColumn
-      
+   - JUnit to test  
 ## Versions
 
 - [version 1.0](https://github.com/AlbertProfe/cifojava2022-3/tree/87b651b003f73365f9c8ecadfc81ac3740b40d03) : basic project:
