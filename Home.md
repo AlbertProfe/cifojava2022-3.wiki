@@ -82,7 +82,7 @@ Welcome to the cifojava2022-3 wiki!
   - @Controller instead of @RestController
   - @Service: RestTemplate 
   
-## (7) MongoDB Spring Boot Project with API Rest
+## (7) `MongoDB` Spring Boot Project with API Rest
 ### Library7
 
 - Base project:
