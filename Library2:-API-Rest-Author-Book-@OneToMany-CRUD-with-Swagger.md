@@ -8,7 +8,7 @@ Welcome to the cifojava2022-3 wiki!
   - POM
   - API REST Book
   - DataBase H2: `Library2`
-    -  [First-time CREATE DDL](https://drive.google.com/file/d/1G5kxJpUKaL1lHpwez_w8_nCIqF68WVLx/view) : First-time CREATE DDL option in `application.properties`
+    -  [First-time CREATE DDL](https://drive.google.com/file/d/1G5kxJpUKaL1lHpwez_w8_nCIqF68WVLx/view) : First-time CREATE DDL option (after that `UPDATE`) in `application.properties`
   - Application.properties
   - Command Line Runner with methods to test
   - Swagger: [URL swagger](http://localhost:8080/swagger-ui.html) : http://localhost:8080/swagger-ui.html
