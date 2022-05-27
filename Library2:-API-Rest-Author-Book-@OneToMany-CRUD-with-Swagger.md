@@ -63,4 +63,4 @@ Welcome to the cifojava2022-3 wiki!
 
     ![responseEntity](https://drive.google.com/uc?id=1lFKbZsPeZZpPD7tumLy0uBMZBUbk37Zg)
 
-    ![bookRestController](/1hePytPcKLCTokv-IrYvovDw1GyfS6FVN)
+    ![bookRestController](https://drive.google.com/uc?id=1hePytPcKLCTokv-IrYvovDw1GyfS6FVN)
