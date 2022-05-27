@@ -49,5 +49,8 @@ Welcome to the cifojava2022-3 wiki!
 
 - [version 1.1](https://github.com/AlbertProfe/cifojava2022-3/tree/a595dc5091a5da200463d32bab765c93ddcbed24) : tests done by `JUnit` and `Swagger`
       - assign `Book > Autor` and `Author > Book`
-      - study this problem:
+      - study this problem : [save books from aiuthor without authorId](https://drive.google.com/drive/folders/1L9iBRfn905Mii9knDRPd9DAfft7C0PGv?usp=sharing)
+      - study this problem :  [save author-book from REST ](https://drive.google.com/drive/folders/1L9iBRfn905Mii9knDRPd9DAfft7C0PGv?usp=sharing)
+
+
 - [version 1.2]() : refactor and ddd (domains) 
