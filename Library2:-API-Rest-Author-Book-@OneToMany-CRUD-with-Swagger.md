@@ -67,3 +67,6 @@ Welcome to the cifojava2022-3 wiki!
   - all CRUD book methods impplemented 
 
     ![bookRestController](https://drive.google.com/uc?id=1hePytPcKLCTokv-IrYvovDw1GyfS6FVN)
+
+
+[Check this: offcial repo book JPA](https://spring.io/projects/spring-data-jpa#samples)
