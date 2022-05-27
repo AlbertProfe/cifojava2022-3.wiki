@@ -58,9 +58,12 @@ Welcome to the cifojava2022-3 wiki!
     ![onetomany](https://drive.google.com/uc?id=1S6DiNKJkFCrI5oMF_WAphrYvalcibT5C)
 
 - [version 1.2](https://github.com/AlbertProfe/cifojava2022-3/tree/5b17db1bba7a81711c65a9db10c6a7a27c791780) : refactor and ddd (domains) 
-  
+  - refactor to DDD,domains
+
     ![onetomany](https://drive.google.com/uc?id=1_sZRKxtMZ4lG64mLbkhbhDii2VFbhchn)
+  - responseEntity in action
 
     ![responseEntity](https://drive.google.com/uc?id=1lFKbZsPeZZpPD7tumLy0uBMZBUbk37Zg)
+  - all CRUD book methods impplemented 
 
     ![bookRestController](https://drive.google.com/uc?id=1hePytPcKLCTokv-IrYvovDw1GyfS6FVN)
