@@ -52,5 +52,9 @@ Welcome to the cifojava2022-3 wiki!
   - **study this problem** : [save books from aiuthor without authorId](https://drive.google.com/drive/folders/1L9iBRfn905Mii9knDRPd9DAfft7C0PGv?usp=sharing)
   - **study this problem** :  [save author-book from REST ](https://drive.google.com/drive/folders/1zF2wzHDeNm2XxKfSXS11HI2sgMx6OUii?usp=sharing)
   - @Jsonignore in @ManyToOne author attribute's book to **avoid** `Infinite Recursion`
+  - Execution `1:n`
+
+    ![onetomany](https://drive.google.com/uc?id=1S6DiNKJkFCrI5oMF_WAphrYvalcibT5C)
+
 
 - [version 1.2]() : refactor and ddd (domains) 
