@@ -60,3 +60,5 @@ Welcome to the cifojava2022-3 wiki!
 - [version 1.2]() : refactor and ddd (domains) 
   
     ![onetomany](https://drive.google.com/uc?id=1_sZRKxtMZ4lG64mLbkhbhDii2VFbhchn)
+
+    ![responseEntity](https://drive.google.com/uc?id=1lFKbZsPeZZpPD7tumLy0uBMZBUbk37Zg)
