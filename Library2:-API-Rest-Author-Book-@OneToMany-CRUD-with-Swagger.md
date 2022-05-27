@@ -47,5 +47,7 @@ Welcome to the cifojava2022-3 wiki!
       - infinite recuresion is running so ... `@Jsonignore` besides `@ManyToOne` [(1)](https://stackoverflow.com/questions/17445657/hibernate-onetomany-java-lang-stackoverflowerror)
       - also in `toString` so write it without `author` [(2)](https://github.com/projectlombok/lombok/issues/2255)
 
-- [version 1.1]() : test JUnit and Swagger assign `Book > Autor` and `Author > Book`
+- [version 1.1](https://github.com/AlbertProfe/cifojava2022-3/tree/a595dc5091a5da200463d32bab765c93ddcbed24) : tests done by `JUnit` and `Swagger`
+      - assign `Book > Autor` and `Author > Book`
+      - study this problem:
 - [version 1.2]() : refactor and ddd (domains) 
