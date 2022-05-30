@@ -21,16 +21,40 @@ Welcome to the cifojava2022-3 wiki!
   - `n:m` [relationship](https://docs.jboss.org/hibernate/jpa/2.1/api/javax/persistence/ManyToMany.html): `inverse-side` or `owning-side`
      - Every @ManyToMany association has **two sides** and a **join table**:
        - the owning side
+       - the **join table** for the relationship created 
+         - the **join table** must be specified on the **owning side**. 
        - and the non-owning, or inverse, side.
-       - The **join table** for the relationship, if not defaulted, 
-     - The **join table** is must be specified on the **owning side**. 
      - If the association is bidirectional, either side may be designated as the owning side.
      - If the relationship is (not) bidirectional, the **non-owning side must use the mappedBy element of the @ManyToMany annotation** to specify the relationship field or property of the owning side. 
   - Annotations:
     - @OneToOne 
     - @ManyToMany
     - @JoinTable
-  
+  - Example:
+
+           @Entity
+           public class User{
+
+
+           @ManyToMany
+           @JoinTable(name = "USER_PRODUCT"
+                  joinColumns = @JoinColumn(name = "USER_FK"),
+                  inverseJoinColumns = @JoinColumn(name = "PRODUCT_FK"))
+           public Set<Product> products
+
+
+
+           @Entity
+           public class Product {
+
+           @ManyToMany
+           @JoinTable(name = "USER_PRODUCT"
+                 joinColumns = @JoinColumn(name = "PRODUCT_FK"),
+                 inverseJoinColumns = @JoinColumn(name = "USER_FK"))
+           public Set<User> users
+
+
+
      
 ## Versions
 
