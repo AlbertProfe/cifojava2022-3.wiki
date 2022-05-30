@@ -16,9 +16,9 @@ Welcome to the cifojava2022-3 wiki!
 
 ## New tools
 
-  - `Library` and 'Address' @Entity
-  - `1:1' relationship
-  - `n:m` [relationship](https://docs.jboss.org/hibernate/jpa/2.1/api/javax/persistence/ManyToMany.html): inverse-side or owning-side
+  - `Library` and `Address` @Entity
+  - `1:1` relationship
+  - `n:m` [relationship](https://docs.jboss.org/hibernate/jpa/2.1/api/javax/persistence/ManyToMany.html): `inverse-side` or `owning-side`
      - Every @ManyToMany association has **two sides**:
        - the owning side
        - and the non-owning, or inverse, side.
