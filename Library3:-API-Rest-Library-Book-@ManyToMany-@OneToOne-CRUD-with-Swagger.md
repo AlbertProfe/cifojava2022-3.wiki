@@ -78,6 +78,11 @@ Welcome to the cifojava2022-3 wiki!
   - Library, Address and Book @Entity _without_ basic CRUD operations (Read and Create)
   - without assigning `Library <n:m> Book` and `Library <1:1> Address`
   - H2 : library3 created
-  - included **swagger  **
+  - included **swagger**
+
+- [version 2.0]() : test basic project creating tables (**DDL create**) and objects
+
+ 
+  
   
 
