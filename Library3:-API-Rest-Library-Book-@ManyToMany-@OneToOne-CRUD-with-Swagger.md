@@ -35,12 +35,12 @@ Welcome to the cifojava2022-3 wiki!
            @Entity
            public class User{
 
-
            @ManyToMany
            @JoinTable(name = "USER_PRODUCT"
                   joinColumns = @JoinColumn(name = "USER_FK"),
                   inverseJoinColumns = @JoinColumn(name = "PRODUCT_FK"))
            public Set<Product> products
+
 
 
 
