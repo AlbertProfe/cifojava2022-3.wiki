@@ -73,3 +73,11 @@ Welcome to the cifojava2022-3 wiki!
    
 ## Versions
 
+- [version 1.0](https://github.com/AlbertProfe/cifojava2022-3/tree/e69d5129c06432fe0c6e879beffeb49a89c48672) : basic project:
+
+  - Library, Address and Book @Entity _without_ basic CRUD operations (Read and Create)
+  - without assigning `Library <n:m> Book` and `Library <1:1> Address`
+  - H2 : library3 created
+  - included **swagger  **
+  
+
