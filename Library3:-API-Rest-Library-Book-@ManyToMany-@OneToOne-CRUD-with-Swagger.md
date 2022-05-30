@@ -19,11 +19,11 @@ Welcome to the cifojava2022-3 wiki!
   - `Library` and `Address` @Entity
   - `1:1` relationship
   - `n:m` [relationship](https://docs.jboss.org/hibernate/jpa/2.1/api/javax/persistence/ManyToMany.html): `inverse-side` or `owning-side`
-     - Every @ManyToMany association has **two sides**:
+     - Every @ManyToMany association has **two sides** and a **join table**:
        - the owning side
        - and the non-owning, or inverse, side.
-     - The **join table** for the relationship, if not defaulted, 
-       - The **join table** is must be specified on the **owning side**. 
+       - The **join table** for the relationship, if not defaulted, 
+     - The **join table** is must be specified on the **owning side**. 
      - If the association is bidirectional, either side may be designated as the owning side.
      - If the relationship is (not) bidirectional, the **non-owning side must use the mappedBy element of the @ManyToMany annotation** to specify the relationship field or property of the owning side. 
   - Annotations:
