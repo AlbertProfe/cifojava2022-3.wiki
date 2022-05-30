@@ -30,7 +30,7 @@ Welcome to the cifojava2022-3 wiki!
     - @OneToOne 
     - @ManyToMany
     - @JoinTable
-  - Example:
+  - Example **@ManyToMany**:
 
            @Entity
            public class User{
@@ -53,8 +53,23 @@ Welcome to the cifojava2022-3 wiki!
                  inverseJoinColumns = @JoinColumn(name = "USER_FK"))
            public Set<User> users
 
+ -  Example **@OneToOne**:
+ 
+           @Entity
+           public class Library{
+            
+           @OneToOne(mappedBy = "address", cascade = CascadeType.ALL)
+           private Address address;
 
 
-     
+
+           @Entity
+           public class Address{
+
+           @OneToOne(cascade = CascadeType.ALL, fetch = FetchType.EAGER)
+           @JoinColumn(name = "LIBRARY_FK", nullable = false)
+           private Library library;
+  
+   
 ## Versions
 
