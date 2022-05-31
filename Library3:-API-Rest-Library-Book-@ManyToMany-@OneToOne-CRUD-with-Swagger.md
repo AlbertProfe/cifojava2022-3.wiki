@@ -108,4 +108,14 @@ Welcome to the cifojava2022-3 wiki!
 
      ![Assign](https://drive.google.com/uc?id=19aZFT1odmht5MWdRVqyTxQFbm6OIXFM7)
  
+- [version 3.0](https://github.com/AlbertProfe/cifojava2022-3/tree/8d09cd9d5b4381dba7052567f2449022751be711) : test (JUnit, unitary test)
+  - Images and java class:
 
+    [LibraryApplicationTests.java](https://github.com/AlbertProfe/cifojava2022-3/blob/8d09cd9d5b4381dba7052567f2449022751be711/library3/src/test/java/io/company/library/LibraryApplicationTests.java)
+
+     ![Test OK](https://drive.google.com/uc?id=1mDT8xJqpH2ha0kGCHu9kJn8zqHV3N9vc)
+
+     [LibraryApplicationTests: 5 total, 5 passed
+](https://albertprofe.github.io/cifojava2022-images/)
+
+     
