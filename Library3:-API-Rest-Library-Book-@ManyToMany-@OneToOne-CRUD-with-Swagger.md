@@ -105,6 +105,6 @@ Welcome to the cifojava2022-3 wiki!
    4. **@ManyToMany** `Library <n:m> Book` _bidirectional_ by `LIBRARY_BOOK_JOIN_TABLE`
 
      ![@ManyToMany](https://drive.google.com/uc?id=1zCa95kflyRYEq5ClHocmDJkea7pEYvBT)
-
-  
+     ![@ManyToMany](https://drive.google.com/uc?id= 19aZFT1odmht5MWdRVqyTxQFbm6OIXFM7)
+ 
 
