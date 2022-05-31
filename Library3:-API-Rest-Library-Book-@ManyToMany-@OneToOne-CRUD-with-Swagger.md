@@ -82,7 +82,7 @@ Welcome to the cifojava2022-3 wiki!
 
 - [version 2.0](https://github.com/AlbertProfe/cifojava2022-3/tree/ec3fcf283b14f925ff0037b754e9b0a995b49ca2) : test basic project creating tables (**DDL create and update**) objects and assign `Library <n:m> Book` by `LIBRARY_BOOK_JOIN_TABLE`
 
-   -  ![@ManyToMany](https://drive.google.com/uc?id=1S6DiNKJkFCrI5oMF_WAphrYvalcibT5C)
+   -  ![@ManyToMany](https://drive.google.com/uc?id=1zCa95kflyRYEq5ClHocmDJkea7pEYvBT)
 
   
 
