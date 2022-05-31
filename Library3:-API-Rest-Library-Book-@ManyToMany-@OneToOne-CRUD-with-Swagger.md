@@ -30,7 +30,7 @@ Welcome to the cifojava2022-3 wiki!
     - @OneToOne 
     - @ManyToMany
     - @JoinTable
-  - Example **@ManyToMany**:
+  - Example **@ManyToMany** _bidirectional_:
 
            @Entity
            public class User{
@@ -53,7 +53,7 @@ Welcome to the cifojava2022-3 wiki!
                  inverseJoinColumns = @JoinColumn(name = "USER_FK"))
            public Set<User> users
 
- -  Example **@OneToOne**:
+ -  Example **@OneToOne** _bidirectional_:
  
            @Entity
            public class Library{
@@ -83,8 +83,8 @@ Welcome to the cifojava2022-3 wiki!
 - [version 2.0](https://github.com/AlbertProfe/cifojava2022-3/tree/ec3fcf283b14f925ff0037b754e9b0a995b49ca2) : test (JUnit, unitary test) basic project creating:
    1. tables (**DDL create and update**)
    2. objects and
-   3. assign `Library <n:m> Book` by `LIBRARY_BOOK_JOIN_TABLE`
-   4. **@ManyToMany** `Library <n:m> Book` by `LIBRARY_BOOK_JOIN_TABLE`
+   3. assign `Library <n:m> Book` _bidirectional_ by `LIBRARY_BOOK_JOIN_TABLE`
+   4. **@ManyToMany** `Library <n:m> Book` _bidirectional_ by `LIBRARY_BOOK_JOIN_TABLE`
 
      ![@ManyToMany](https://drive.google.com/uc?id=1zCa95kflyRYEq5ClHocmDJkea7pEYvBT)
 
