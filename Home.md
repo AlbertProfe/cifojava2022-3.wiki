@@ -44,6 +44,7 @@ Welcome to the cifojava2022-3 wiki!
   - @Entity, @RestController, @Service, @CrudRepository JPA 2.0, @Component
 
 [Library1](https://github.com/AlbertProfe/cifojava2022-3/wiki/Library1:-API-Rest-Book-CRUD-with-Postman-Swagger)
+[Repo](https://github.com/AlbertProfe/cifojava2022-3/tree/master/library1)
 
 ## (2) API Rest Author-Book `@OneToMany` `CRUD` with Swagger
 ### Library2
@@ -53,6 +54,7 @@ Welcome to the cifojava2022-3 wiki!
   - Two entities related `@OneToMany`, that is, `1:n` 
 
 [Library2](https://github.com/AlbertProfe/cifojava2022-3/wiki/Library2:-API-Rest-Author-Book-@OneToMany-CRUD-with-Swagger)
+[Repo](https://github.com/AlbertProfe/cifojava2022-3/tree/master/library2)
 
 ## (3) Library-Book `@ManyToMany` and `@OneToOne` `CRUD`
 ### Library3
@@ -62,6 +64,7 @@ Welcome to the cifojava2022-3 wiki!
   - Two/Three entities related `@ManyToMany`, that is, `n:m` 
 
 [Library3](https://github.com/AlbertProfe/cifojava2022-3/wiki/Library3:-API-Rest-Library-Book-@ManyToMany-@OneToOne-CRUD-with-Swagger)
+[Repo](https://github.com/AlbertProfe/cifojava2022-3/tree/master/library3)
 
 ## (4) API Rest Library-Book-Author `@ManyToMany` `@OneToMany` `CRUD` with Swagger and Inherence
 ### Library4
