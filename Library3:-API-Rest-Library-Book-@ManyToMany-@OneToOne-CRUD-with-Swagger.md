@@ -53,6 +53,24 @@ Welcome to the cifojava2022-3 wiki!
                  inverseJoinColumns = @JoinColumn(name = "USER_FK"))
            public Set<User> users
 
+ - Example **@ManyToMany** _unidirectional_:
+
+           @Entity
+           public class User{
+           
+           }
+        
+           @Entity
+           public class Product {
+
+           @ManyToMany
+           @JoinTable(name = "USER_PRODUCT"
+                 joinColumns = @JoinColumn(name = "PRODUCT_FK"),
+                 inverseJoinColumns = @JoinColumn(name = "USER_FK"))
+           public Set<User> users
+
+
+
  -  Example **@OneToOne** _bidirectional_:
  
            @Entity
