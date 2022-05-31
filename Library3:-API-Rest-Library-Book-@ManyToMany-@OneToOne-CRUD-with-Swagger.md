@@ -80,7 +80,7 @@ Welcome to the cifojava2022-3 wiki!
   - H2 : library3 created
   - included **swagger**
 
-- [version 2.0]() : test basic project creating tables (**DDL create**) and objects
+- [version 2.0](https://github.com/AlbertProfe/cifojava2022-3/tree/ec3fcf283b14f925ff0037b754e9b0a995b49ca2) : test basic project creating tables (**DDL create and update**) objects and assign `Library <n:m> Book` by `LIBRARY_BOOK_JOIN_TABLE`
 
  
   
