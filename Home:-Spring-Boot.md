@@ -7,7 +7,7 @@ Welcome to the cifojava2022-3 wiki!
 |  Library0  | Server | Basic Spring Boot Project | [Done](https://github.com/AlbertProfe/cifojava2022-3/wiki#0-basic-spring-boot-project) |
 |  Library1  | Server-Rest | API Rest Book `CRUD` with Postman/Swagger| [Done](https://github.com/AlbertProfe/cifojava2022-3/wiki/Library1:-API-Rest-Book-CRUD-with-Postman-Swagger) |
 |  Library2  | Server-Rest | API Rest Author-Book `@OneToMany` `@ManyToOne` `CRUD` with Swagger  | [Done](https://github.com/AlbertProfe/cifojava2022-3/wiki/Library2:-API-Rest-Author-Book-@OneToMany-CRUD-with-Swagger) |
-|  Library3  | Server | Library-Book `@ManyToMany` `@OneToOne` `CRUD` | **[Doing](https://github.com/AlbertProfe/cifojava2022-3/wiki/Library3:-API-Rest-Library-Book-@ManyToMany-@OneToOne-CRUD-with-Swagger)** |
+|  Library3  | Server | Library-Book `@ManyToMany` `@OneToOne` `CRUD` | [Done](https://github.com/AlbertProfe/cifojava2022-3/wiki/Library3:-API-Rest-Library-Book-@ManyToMany-@OneToOne-CRUD-with-Swagger) |
 |  Library4  | Server-Rest | API Rest Library-Book-Author `@ManyToMany` `@OneToMany` `CRUD` with Swagger and Inherence | [To-do]() |
 |  Library5  | Server-Web | `ThymeLeaf` Web Project | [To-do]() |
 |  Library6  | Client-Web | ThymeLeaf Web Project `RestTemplate` (data from API Rest) | [To-do]() |
@@ -52,7 +52,7 @@ Welcome to the cifojava2022-3 wiki!
   - Library1
   - Two entities related `@OneToMany`, that is, `1:n` 
 
-## (3) API Rest Library-Book `@ManyToMany` `CRUD` with Swagger
+## (3) Library-Book `@ManyToMany` and `@MOneToOne` `CRUD`
 ### Library3
 
 - Base project:
