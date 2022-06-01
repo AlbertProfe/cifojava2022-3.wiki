@@ -35,6 +35,11 @@ Welcome to the cifojava2022-3 wiki!
            link: <form th:action="@{/createOrder}">
            action: <input type="button" th:value**="#{form.submit}" />
            path: `<a th:href="@{/admin/users}">` 
+      
+     - How to write `th:`
+
+        ![ThymeLeaf](https://drive.google.com/uc?id=1A6CldURgg_uUl7MV-0-vmHwxIlsx94VJ)
+
 
 
 ## Versions
@@ -57,6 +62,7 @@ Welcome to the cifojava2022-3 wiki!
      - ThymeLeaf
         ![ThymeLeaf](https://drive.google.com/uc?id=1rjEWoRUchDfAb5z1YO7ES0_SR_1fhOP9)
 
+1A6CldURgg_uUl7MV-0-vmHwxIlsx94VJ
 
 
   
