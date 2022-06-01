@@ -5,13 +5,16 @@ Welcome to the cifojava2022-3 wiki!
 ## Base project
 
 - Base project:
+  - @Entity `book` and `List<Book>`
   - POM
   - ThymeLeaf dependency
+
+- To work from base-project
   - DataBase H2: `Library2`
     -  [First-time CREATE DDL](https://drive.google.com/file/d/1G5kxJpUKaL1lHpwez_w8_nCIqF68WVLx/view) : First-time CREATE DDL option (after that `UPDATE`) in `application.properties`
   - Application.properties
   - Command Line Runner with methods to test
-  - @Entity, @Controller, @Service, @CrudRepository JPA 2.0, @Component
+  - @Service, @CrudRepository JPA 2.0, @Component
   - @Test JUnit Jupiter 
 
 ## New tools
