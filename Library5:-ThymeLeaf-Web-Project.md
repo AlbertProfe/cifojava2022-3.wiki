@@ -42,7 +42,6 @@ Welcome to the cifojava2022-3 wiki!
 - [version 1.0](https://github.com/AlbertProfe/cifojava2022-3/tree/cbc8ee8d6302cca40b850bcaf7c45f1a9fd45a4d) : basic project from `library`
 
 - [version 2.0](https://github.com/AlbertProfe/cifojava2022-3/tree/6b7e9b10f91ecfb434c24abca9a00b6c88b7afbf) : _evolving_ project with:
-
    - POM with [new](https://github.com/AlbertProfe/cifojava2022-3/blob/6b7e9b10f91ecfb434c24abca9a00b6c88b7afbf/library5/pom.xml) dependencies
    - H2-DB `library5` with:
      - application.properities
@@ -52,8 +51,11 @@ Welcome to the cifojava2022-3 wiki!
    - new HTML: `newBook`   
    - some basic refactoring 
    - What exactly does Chrome render? And what does Thymeleaf do? 
+     - Chrome dev inspector
+        ![Chrome dev inspector](https://drive.google.com/uc?id=1ieF6e5gnDVTyVUAzlUtwBZrB3uxLA7-T)
 
-     - ![Chrome dev inspector](https://drive.google.com/uc?id=https://drive.google.com/uc?id=FILE_ID)
+     - ThymeLeaf
+        ![ThymeLeaf](https://drive.google.com/uc?id=1rjEWoRUchDfAb5z1YO7ES0_SR_1fhOP9)
 
 
 
