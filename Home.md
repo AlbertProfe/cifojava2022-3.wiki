@@ -29,7 +29,10 @@ Welcome to the cifojava2022-3 wiki!
      on Advanced Settings: Allow Auto-make`
   * Very simple project: **no database**, `@BookService` with an `ArrayList<Book> books` where _books_ are stored
   * `@RestController` and `@Controller` to publish JSON data and an HTML web with _Thymeleaf_
+
 * [version 1.0](https://github.com/AlbertProfe/cifojava2022-3/tree/d9af131064c4c47ef9797c09e53cbc6b48023746) : spring boot executions, api REST and web
+* [version 2.0](https://github.com/AlbertProfe/cifojava2022-3/tree/33ab432930f3cb8f9aa66a4d6335b90eaea82e31) : just some little modifications to explain what is `th:`
+
 
 ## (1) API Rest Book `CRUD` with Postman/Swagger
 ### Library1
