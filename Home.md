@@ -64,7 +64,7 @@ Welcome to the cifojava2022-3 wiki!
 
 - Base project:
   - Library2
-  - Two/Three entities related `@ManyToMany`, that is, `n:m` 
+  - Two/Three entities related `@ManyToMany`, that is, `n:m` and `@OneToOne` `1:1`
 
 [Library3](https://github.com/AlbertProfe/cifojava2022-3/wiki/Library3:-API-Rest-Library-Book-@ManyToMany-@OneToOne-CRUD-with-Swagger) / 
 [Repo](https://github.com/AlbertProfe/cifojava2022-3/tree/master/library3)
