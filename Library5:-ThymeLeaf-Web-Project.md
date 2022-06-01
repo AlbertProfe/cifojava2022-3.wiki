@@ -39,6 +39,17 @@ Welcome to the cifojava2022-3 wiki!
 
 ## Versions
 
-- [version 1.0](https://github.com/AlbertProfe/cifojava2022-3/tree/cbc8ee8d6302cca40b850bcaf7c45f1a9fd45a4d) : basic project:
+- [version 1.0](https://github.com/AlbertProfe/cifojava2022-3/tree/cbc8ee8d6302cca40b850bcaf7c45f1a9fd45a4d) : basic project from `library`
+
+- [version 2.0](https://github.com/AlbertProfe/cifojava2022-3/tree/6b7e9b10f91ecfb434c24abca9a00b6c88b7afbf) : _evolving_ project with:
+
+   - POM with new dependencies
+   - H2-DB `library5` with:
+     - application.properities
+     - @Entity
+     - @CrudRepository 
+   - @Controller and @Service
+   - new HTML: `newBook`   
+   - some basic refactoring 
 
   
