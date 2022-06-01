@@ -20,14 +20,23 @@ Welcome to the cifojava2022-3 wiki!
 ## New tools
 
   - ThymeLeaf
-    - Most Thymeleaf attributes allow their values to be set as or containing expressions, which we will call Standard Expressions because of the dialects they are used in. These can be of five types:
+    - Most Thymeleaf **attributes allow their values to be set as or containing expressions**, which we will call Standard Expressions because of the dialects they are used in. These can be of five types:
 
            ${...} : Variable expressions.
            *{...} : Selection expressions.
            #{...} : Message (i18n) expressions.
            @{...} : Link (URL) expressions.
            ~{...} : Fragment expressions.
-   
+
+     - Attributes `th:`
+
+           message: <p th:text="#{msg.welcome}">Welcome everyone!</p>
+           list: <li th:each="book : ${books}" th:text="${book.title}">En las Orillas del Sar</li>
+           link: <form th:action="@{/createOrder}">
+           action: <input type="button" th:value**="#{form.submit}" />
+           path: `<a th:href="@{/admin/users}">` 
+
+
 ## Versions
 
 - [version 1.0](https://github.com/AlbertProfe/cifojava2022-3/tree/cbc8ee8d6302cca40b850bcaf7c45f1a9fd45a4d) : basic project:
