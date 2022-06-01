@@ -19,7 +19,7 @@ Welcome to the cifojava2022-3 wiki!
 
 ## New tools
 
-  - ThymeLeaf
+  - ThymeLeaf `Templates Engine`
     - Most Thymeleaf **attributes allow their values to be set as or containing expressions**, which we will call Standard Expressions because of the dialects they are used in. These can be of five types:
 
            ${...} : Variable expressions.
