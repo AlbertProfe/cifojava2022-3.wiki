@@ -17,7 +17,9 @@ Welcome to the cifojava2022-3 wiki!
 
 
 ## (0) Basic Spring Boot project
-### Library0
+<details>
+<summary>Library0</summary>
+
 
 * Preliminary works:
   * Create project on [Spring Init](https://start.spring.io/)
@@ -32,10 +34,11 @@ Welcome to the cifojava2022-3 wiki!
 
 * [version 1.0](https://github.com/AlbertProfe/cifojava2022-3/tree/d9af131064c4c47ef9797c09e53cbc6b48023746) : spring boot executions, api REST and web
 * [version 2.0](https://github.com/AlbertProfe/cifojava2022-3/tree/33ab432930f3cb8f9aa66a4d6335b90eaea82e31) : just some little modifications to explain what is `th:`
-
+</details>
 
 ## (1) API Rest Book `CRUD` with Postman/Swagger
-### Library1
+<details>
+<summary>Library1</summary>
 
 - Base project:
   - POM
@@ -48,9 +51,11 @@ Welcome to the cifojava2022-3 wiki!
 
 [Library1](https://github.com/AlbertProfe/cifojava2022-3/wiki/Library1:-API-Rest-Book-CRUD-with-Postman-Swagger) / 
 [Repo](https://github.com/AlbertProfe/cifojava2022-3/tree/master/library1)
+</details>
 
 ## (2) API Rest Author-Book `@OneToMany` `CRUD` with Swagger
-### Library2
+<details>
+<summary>Library02/summary>
 
 - Base project:
   - Library1
@@ -58,9 +63,11 @@ Welcome to the cifojava2022-3 wiki!
 
 [Library2](https://github.com/AlbertProfe/cifojava2022-3/wiki/Library2:-API-Rest-Author-Book-@OneToMany-CRUD-with-Swagger) / 
 [Repo](https://github.com/AlbertProfe/cifojava2022-3/tree/master/library2)
+</details>
 
 ## (3) Library-Book `@ManyToMany` and `@OneToOne` `CRUD`
-### Library3
+<details>
+<summary>Library3</summary>
 
 - Base project:
   - Library2
@@ -68,52 +75,65 @@ Welcome to the cifojava2022-3 wiki!
 
 [Library3](https://github.com/AlbertProfe/cifojava2022-3/wiki/Library3:-API-Rest-Library-Book-@ManyToMany-@OneToOne-CRUD-with-Swagger) / 
 [Repo](https://github.com/AlbertProfe/cifojava2022-3/tree/master/library3)
+</details>
 
 ## (4) API Rest Library-Book-Author `@ManyToMany` `@OneToMany` `CRUD` with Swagger and Inherence
-### Library4
+<details>
+<summary>Library4</summary>
 
 - Base project:
   - Library2 and Library3
   - Inherence and Interficies
   - Audit and JavaFaker
   - JPQL  
+</details>
 
 ## (5) `ThymeLeaf` Web Project
-### Library5
+<details>
+<summary>Library5</summary>
 
 - Base project:
   - Library
   - Templates **HTML** Thymeleaf, `Templates Engine`
   - @Controller instead of @RestController
+</details>
   
 ## (6) ThymeLeaf Web Project `RestTemplate` (data from API Rest)
-### Library6
+<details>
+<summary>Library6</summary>
 
 - Base project:
   - Library3
   - Templates html Thymeleaf
   - @Controller instead of @RestController
   - @Service: RestTemplate 
-  
+</details>  
+
 ## (7) `MongoDB` Spring Boot Project with API Rest
-### Library7
+<details>
+<summary>Library7/summary>
 
 - Base project:
   - Library3
   - MongoCrud
   - @RestController
+</details>
 
 ## (8) `Websockets` Spring Boot Project with JS Web-Client
-### Library8
+<details>
+<summary>Library8</summary>
 
 - Base project:
   - Library3
   - WebSocket
   - STOMP Web-Client JS
-  
+</details>
+ 
  ## (9) `GraphQL` Spring Boot Project with PlayGround
-### Library9
+<details>
+<summary>Library9</summary>
 
 - Base project:
   - Library3
   - GraphQL
+</details>
