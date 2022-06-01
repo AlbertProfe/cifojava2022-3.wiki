@@ -30,6 +30,6 @@ Welcome to the cifojava2022-3 wiki!
    
 ## Versions
 
-- [version 1.0]() : basic project:
+- [version 1.0](https://github.com/AlbertProfe/cifojava2022-3/tree/cbc8ee8d6302cca40b850bcaf7c45f1a9fd45a4d) : basic project:
 
   
