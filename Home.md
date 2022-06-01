@@ -55,7 +55,7 @@ Welcome to the cifojava2022-3 wiki!
 
 ## (2) API Rest Author-Book `@OneToMany` `CRUD` with Swagger
 <details>
-<summary>Library02/summary>
+<summary>Library2</summary>
 
 - Base project:
   - Library1
@@ -111,7 +111,7 @@ Welcome to the cifojava2022-3 wiki!
 
 ## (7) `MongoDB` Spring Boot Project with API Rest
 <details>
-<summary>Library7/summary>
+<summary>Library7</summary>
 
 - Base project:
   - Library3
