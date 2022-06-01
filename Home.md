@@ -83,7 +83,7 @@ Welcome to the cifojava2022-3 wiki!
 
 - Base project:
   - Library
-  - Templates html Thymeleaf
+  - Templates **HTML** Thymeleaf, `Templates Engine`
   - @Controller instead of @RestController
   
 ## (6) ThymeLeaf Web Project `RestTemplate` (data from API Rest)
