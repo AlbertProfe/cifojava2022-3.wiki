@@ -73,16 +73,16 @@ Welcome to the cifojava2022-3 wiki!
 ### Library4
 
 - Base project:
-  - Library3
+  - Library2 and Library3
   - Inherence and Interficies
-  - Audit
-  - JavaFaker  
+  - Audit and JavaFaker
+  - JPQL  
 
 ## (5) `ThymeLeaf` Web Project
 ### Library5
 
 - Base project:
-  - Library3
+  - Library
   - Templates html Thymeleaf
   - @Controller instead of @RestController
   
