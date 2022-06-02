@@ -1,1 +1,44 @@
-4
+Welcome to the cifojava2022-3 wiki!
+
+# Spring Boot Projects: Library4
+
+## Base project
+
+- Base project:
+  - POM
+  - `1:n` relationship: unidrectional or bidirectional
+    - @Entity `book` and `List<Book>`
+    - Author @Entity
+  - `1:1` relationship 
+    - `library` and `address` @Entity
+  - `n:m` @Entity `book` and `library`
+  - Annotations:
+    - @OneToMany
+    - @ManyToMany
+    - @JoinColumn
+    - @OneToOne
+    - @ManyToMany
+    - @JoinTable
+  - Swagger: [URL swagger](http://localhost:8080/swagger-ui.html) : http://localhost:8080/swagger-ui.html
+  - [JUnit Jupiter](https://junit.org/junit5/) to test
+  - DataBase H2: `Library4`
+    - [First-time CREATE DDL](https://drive.google.com/file/d/1G5kxJpUKaL1lHpwez_w8_nCIqF68WVLx/view) : First-time CREATE DDL option (after that `UPDATE`) in `application.properties` 
+    - Application.properties 
+    - Command Line Runner with methods to test
+    - @Service, @CrudRepository JPA 2.0, @Component
+
+
+
+
+## New tools
+
+   - `n:m` with `1:n` and `n:1`, with @Entity `borrow`
+   - JavaFaker
+   - Audit
+   - Inherence and Interfaces
+   - JPQL  
+  
+## Versions
+
+- [version 1.0]() : basic project from `library`
+
