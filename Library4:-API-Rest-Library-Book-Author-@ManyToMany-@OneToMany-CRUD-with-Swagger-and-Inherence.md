@@ -37,6 +37,14 @@ Welcome to the cifojava2022-3 wiki!
    - Audit
    - Inherence and Interfaces
    - JPQL  
+   - DTO
+   - UML
+     - Tentative UML to study:
+
+
+![UML]( https://github.com/AlbertProfe/cifojava2022-images/blob/3b6350cd57fbab6834b018c849e70efd104d9dcf/library_javacifo_2022-3.png)   
+
+
   
 ## Versions
 
