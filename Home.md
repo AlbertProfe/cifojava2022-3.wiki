@@ -8,7 +8,7 @@ Welcome to the cifojava2022-3 wiki!
 |  Library1  | Server-Rest | API Rest Book `CRUD` with Postman/Swagger| [Done](https://github.com/AlbertProfe/cifojava2022-3/wiki/Library1:-API-Rest-Book-CRUD-with-Postman-Swagger) |
 |  Library2  | Server-Rest | API Rest Author-Book `@OneToMany` `@ManyToOne` `CRUD` with Swagger  | [Done](https://github.com/AlbertProfe/cifojava2022-3/wiki/Library2:-API-Rest-Author-Book-@OneToMany-CRUD-with-Swagger) |
 |  Library3  | Server | Library-Book `@ManyToMany` `@OneToOne` `CRUD` | [Done](https://github.com/AlbertProfe/cifojava2022-3/wiki/Library3:-API-Rest-Library-Book-@ManyToMany-@OneToOne-CRUD-with-Swagger) |
-|  Library4  | Server-Rest | API Rest Library-Book-Author `@ManyToMany` `@OneToMany` `CRUD` with Swagger and Inherence | [To-do]() |
+|  **Library4**  | **Server-Rest** | **API Rest Library-Book-Author `@ManyToMany` `@OneToMany` `CRUD` with Swagger and Inherence** | **[To-do]()** |
 |  **Library5**  | **Server-Web** | **`ThymeLeaf` Web Project** | **[Doing]()** |
 |  Library6  | Client-Web | ThymeLeaf Web Project `RestTemplate` (data from API Rest) | [To-do]() |
 |  Library7  | Server-Rest | `MongoDB` Spring Boot Project with API Rest | [To-do]() |
