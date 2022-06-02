@@ -41,7 +41,7 @@ Welcome to the cifojava2022-3 wiki!
    - UML
      - Tentative UML to study:
 
-       ![UML]( [library_javacifo_2022-3.png](https://github.com/AlbertProfe/cifojava2022-images/blob/b0af16a82af54d970c1c06d9cd2975b9a9847c47/library_javacifo_2022-3.png))   
+       ![UML](https://github.com/AlbertProfe/cifojava2022-images/blob/b0af16a82af54d970c1c06d9cd2975b9a9847c47/library_javacifo_2022-3.png)   
         
   
 ## Versions
