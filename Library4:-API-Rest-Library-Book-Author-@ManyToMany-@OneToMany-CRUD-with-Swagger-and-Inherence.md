@@ -36,13 +36,16 @@ Welcome to the cifojava2022-3 wiki!
    - JavaFaker
    - Audit
    - Inherence and Interfaces
-   - JPQL  
-   - DTO
-   - UML
+   - JPQL: [Java Persistence/JPQL](https://en.wikibooks.org/wiki/Java_Persistence/JPQL)  
+   - DTO:
+     - **Data Transfer Object** [DTO](https://en.wikipedia.org/wiki/Data_transfer_object) _is an object that carries data between processes._ 
+     - [Martin Fowlwer's article](https://martinfowler.com/eaaCatalog/dataTransferObject.html) 
+   - Create QR 
+   - UML back-end
      - Tentative UML to study:
 
        ![UML](https://github.com/AlbertProfe/cifojava2022-images/blob/b0af16a82af54d970c1c06d9cd2975b9a9847c47/library_javacifo_2022-3.png)   
-        
+   
   
 ## Versions
 
