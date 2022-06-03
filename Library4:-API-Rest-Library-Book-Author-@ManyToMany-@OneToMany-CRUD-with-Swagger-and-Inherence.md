@@ -36,8 +36,29 @@ Welcome to the cifojava2022-3 wiki!
    - `getUUID`, spring [doc](https://docs.spring.io/spring-integration/api/org/springframework/integration/util/UUIDConverter.html) 
    - **Audit**, as a Abstract class, [example](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/example9/src/main/java/com/example/example9/AuditLibrary.java)
    - Inherence and Interfaces
-   - JPQL: [Java Persistence/JPQL](https://en.wikibooks.org/wiki/Java_Persistence/JPQL)  
-   - DTO:
+
+           @MappedSuperclass
+           //not @Entity
+           public class Book{
+
+             @Id
+             //private long bookId;
+             private UUid bookId;
+             private String title;
+             // constructor, getters, setters
+           }
+
+        
+           @Entity
+           public class BookItem extends Book{
+
+             private long bookItemId;
+             private boolean isLost;
+            // constructor, getters, setters 
+           }
+
+   - JPQL : [Java Persistence/JPQL](https://en.wikibooks.org/wiki/Java_Persistence/JPQL)  
+   - DTO, Data Transfer Object :
      - **Data Transfer Object** [DTO](https://en.wikipedia.org/wiki/Data_transfer_object) _is an object that carries data between processes._ 
      - [Martin Fowlwer's article](https://martinfowler.com/eaaCatalog/dataTransferObject.html) 
    - Create QR 
