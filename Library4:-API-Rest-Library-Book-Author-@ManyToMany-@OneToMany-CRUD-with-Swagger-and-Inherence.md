@@ -53,7 +53,7 @@ Welcome to the cifojava2022-3 wiki!
         
            @Entity
            public class BookItem extends Book{
-
+             @Id
              private long bookItemId;
              private boolean isLost;
             // constructor, getters, setters 
