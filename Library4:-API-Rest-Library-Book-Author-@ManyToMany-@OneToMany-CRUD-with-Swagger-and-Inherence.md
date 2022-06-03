@@ -32,7 +32,9 @@ Welcome to the cifojava2022-3 wiki!
 
 ## New tools
 
-   - `n:m` with `1:n` and `n:1`, with @Entity `borrow`
+   - Define a `n:m` relationship with:
+     - @Entity `borrow`
+     - `book` `1:n` `borrow` `n:1` `user` 
    - `getUUID`, spring [doc](https://docs.spring.io/spring-integration/api/org/springframework/integration/util/UUIDConverter.html) 
    - **Audit**, as a Abstract class, [example](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/example9/src/main/java/com/example/example9/AuditLibrary.java)
    - [Inherence](https://en.wikibooks.org/wiki/Java_Persistence/Inheritance), [Inheritance for a JPA Entity](https://docs.oracle.com/cd/E16439_01/doc.1013/e13981/cmp30cfg016.htm) and [Interface](https://docs.oracle.com/javase/tutorial/java/concepts/interface.html)
