@@ -10,10 +10,13 @@ Welcome to the cifojava2022-3 wiki!
 |  Library3  | Server | Library-Book `@ManyToMany` `@OneToOne` `CRUD` | [Done](https://github.com/AlbertProfe/cifojava2022-3/wiki/Library3:-API-Rest-Library-Book-@ManyToMany-@OneToOne-CRUD-with-Swagger) |
 |  **Library4**  | **Server-Rest** | **API Rest Library-Book-Author `@ManyToMany` `@OneToMany` `CRUD` with Swagger and Inherence** | **[Doing]()** |
 |  **Library5**  | **Server-Web** | **`ThymeLeaf` Web Project** | **[Doing]()** |
-|  Library6  | Client-Web | ThymeLeaf Web Project `RestTemplate` (data from API Rest) | [To-do]() |
-|  Library7  | Server-Rest | `MongoDB` Spring Boot Project with API Rest | [To-do]() |
-|  Library8  | Server-Web | `Websockets` Spring Boot Project with JS Web-Client | [To-do]() |
-|  Library9  | Server-GraphQL | `GraphQL` Spring Boot Project with PlayGround | [To-do]() |
+
+
+| Name | Type | Description | Link |
+| ------------- | ------------- | ------------- | ------------- 
+|  universalPlanes| Server | Basic Spring Boot Project | [Done]() |
+|  inherencejpa | Server-Inherence | Inhrence with `JPA` and UML | [Done]() |
+
 
 
 ## (0) Basic Spring Boot project
@@ -96,44 +99,4 @@ Welcome to the cifojava2022-3 wiki!
   - Library
   - Templates **HTML** Thymeleaf, `Templates Engine`
   - @Controller instead of @RestController
-</details>
-  
-## (6) ThymeLeaf Web Project `RestTemplate` (data from API Rest)
-<details>
-<summary>Library6</summary>
-
-- Base project:
-  - Library3
-  - Templates html Thymeleaf
-  - @Controller instead of @RestController
-  - @Service: RestTemplate 
-</details>  
-
-## (7) `MongoDB` Spring Boot Project with API Rest
-<details>
-<summary>Library7</summary>
-
-- Base project:
-  - Library3
-  - MongoCrud
-  - @RestController
-</details>
-
-## (8) `Websockets` Spring Boot Project with JS Web-Client
-<details>
-<summary>Library8</summary>
-
-- Base project:
-  - Library3
-  - WebSocket
-  - STOMP Web-Client JS
-</details>
- 
- ## (9) `GraphQL` Spring Boot Project with PlayGround
-<details>
-<summary>Library9</summary>
-
-- Base project:
-  - Library3
-  - GraphQL
 </details>
