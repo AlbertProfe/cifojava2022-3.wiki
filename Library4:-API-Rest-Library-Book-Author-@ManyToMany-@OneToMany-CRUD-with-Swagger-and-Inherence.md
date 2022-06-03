@@ -24,7 +24,7 @@ Welcome to the cifojava2022-3 wiki!
   - DataBase H2: `Library4`
     - [First-time CREATE DDL](https://drive.google.com/file/d/1G5kxJpUKaL1lHpwez_w8_nCIqF68WVLx/view) : First-time CREATE DDL option (after that `UPDATE`) in `application.properties` 
     - Application.properties 
-    - Command Line Runner with methods to test
+    - Command Line Runner with methods to test and _JavaFaker_
     - @Service, @CrudRepository JPA 2.0, @Component
 
 
@@ -33,15 +33,15 @@ Welcome to the cifojava2022-3 wiki!
 ## New tools
 
    - `n:m` with `1:n` and `n:1`, with @Entity `borrow`
-   - JavaFaker
-   - Audit
+   - `getUUID`, spring [doc](https://docs.spring.io/spring-integration/api/org/springframework/integration/util/UUIDConverter.html) 
+   - **Audit**, as a Abstract class, [example](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/example9/src/main/java/com/example/example9/AuditLibrary.java)
    - Inherence and Interfaces
    - JPQL: [Java Persistence/JPQL](https://en.wikibooks.org/wiki/Java_Persistence/JPQL)  
    - DTO:
      - **Data Transfer Object** [DTO](https://en.wikipedia.org/wiki/Data_transfer_object) _is an object that carries data between processes._ 
      - [Martin Fowlwer's article](https://martinfowler.com/eaaCatalog/dataTransferObject.html) 
    - Create QR 
-   - UML back-end
+   - UML back-end, done by [draw.io](https://docs.spring.io/spring-integration/api/org/springframework/integration/util/UUIDConverter.html)
      - _Tentative_ draft-UML to study and to start working:
 
        ![UML](https://github.com/AlbertProfe/cifojava2022-images/blob/2389ae129f0587c8fe195a73b25fc065650d00db/library_javacifo_2022-3.png)   
