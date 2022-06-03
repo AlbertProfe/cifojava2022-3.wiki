@@ -42,7 +42,7 @@ Welcome to the cifojava2022-3 wiki!
      - [Martin Fowlwer's article](https://martinfowler.com/eaaCatalog/dataTransferObject.html) 
    - Create QR 
    - UML back-end
-     - Tentative UML to study:
+     - _Tentative_ draft-UML to study and to start working:
 
        ![UML](https://github.com/AlbertProfe/cifojava2022-images/blob/2389ae129f0587c8fe195a73b25fc065650d00db/library_javacifo_2022-3.png)   
    
