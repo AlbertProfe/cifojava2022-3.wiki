@@ -12,11 +12,6 @@ Welcome to the cifojava2022-3 wiki!
 |  **Library5**  | **Server-Web** | **`ThymeLeaf` Web Project** | **[Doing]()** |
 
 
-| Name | Type | Description | Link |
-| ------------- | ------------- | ------------- | ------------- 
-|  universalPlanes| Server | Basic Spring Boot Project | [Done]() |
-|  inherencejpa | Server-Inherence | Inhrence with `JPA` and UML | [Done]() |
-
 
 
 ## (0) Basic Spring Boot project
@@ -100,3 +95,13 @@ Welcome to the cifojava2022-3 wiki!
   - Templates **HTML** Thymeleaf, `Templates Engine`
   - @Controller instead of @RestController
 </details>
+
+
+***
+
+
+| Name | Type | Description | Link |
+| ------------- | ------------- | ------------- | ------------- 
+|  universalPlanes| Server | Basic Spring Boot Project | [Done]() |
+|  inherencejpa | Server-Inherence | Inhrence with `JPA` and UML | [Done]() |
+
