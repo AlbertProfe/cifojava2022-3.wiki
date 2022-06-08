@@ -84,6 +84,7 @@ Welcome to the cifojava2022-3 wiki!
   - Inherence and Interficies
   - Audit and JavaFaker
   - JPQL  
+  - Batch operations and Pagination 
 </details>
 
 ## (5) `ThymeLeaf` Web Project
