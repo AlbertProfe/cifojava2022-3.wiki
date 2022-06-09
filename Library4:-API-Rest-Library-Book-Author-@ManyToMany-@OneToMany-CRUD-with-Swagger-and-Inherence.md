@@ -34,37 +34,40 @@ Welcome to the cifojava2022-3 wiki!
 
    - Define a `n:m` relationship with:
      - @Entity `borrow`
-     - `book` `1:n` `borrow` `n:1` `user` 
-   - `getUUID`, spring [doc](https://docs.spring.io/spring-integration/api/org/springframework/integration/util/UUIDConverter.html) 
-   - **Audit**, as a Abstract class, [example](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/example9/src/main/java/com/example/example9/AuditLibrary.java)
-   - [Inherence](https://en.wikibooks.org/wiki/Java_Persistence/Inheritance), [Inheritance for a JPA Entity](https://docs.oracle.com/cd/E16439_01/doc.1013/e13981/cmp30cfg016.htm) and [Interface](https://docs.oracle.com/javase/tutorial/java/concepts/interface.html)
+       - `book` `1:n` `borrow` `n:1` `user` 
+     - Tools per class 
+       - `getUUID`, spring [doc](https://docs.spring.io/spring-integration/api/org/springframework/integration/util/UUIDConverter.html) 
+       - **Audit**, as a Abstract class, [example](https://github.com/AlbertProfe/Java_AppWeb_Spring_2021/blob/master/example9/src/main/java/com/example/example9/AuditLibrary.java)
+       - JavaFaker 
+       - DTO, Data Transfer Object :
+         - **Data Transfer Object** [DTO](https://en.wikipedia.org/wiki/Data_transfer_object) _is an object that carries data between processes._ 
+         - [Martin Fowlwer's article](https://martinfowler.com/eaaCatalog/dataTransferObject.html) 
+       - Create QR
+       - JPQL : [Java Persistence/JPQL](https://en.wikibooks.org/wiki/Java_Persistence/JPQL)  
+     - Inherence: 
+       - [Inherence](https://en.wikibooks.org/wiki/Java_Persistence/Inheritance), [Inheritance for a JPA Entity](https://docs.oracle.com/cd/E16439_01/doc.1013/e13981/cmp30cfg016.htm) and [Interface](https://docs.oracle.com/javase/tutorial/java/concepts/interface.html)
+       - Study [inherence and JPA](https://github.com/AlbertProfe/cifojava2022-6/wiki) repository **cifojava2022-6**
 
-           @MappedSuperclass
-           //not @Entity
-           public class Book{
+              @MappedSuperclass
+              //not @Entity
+              public class Book{
 
-             @Id
-             //private long bookId;
-             private UUid bookId;
-             private String title;
-             // constructor, getters, setters
-           }
-
+                 @Id
+                 //private long bookId;
+                 private UUid bookId;
+                 private String title;
+                 // constructor, getters, setters
+               }
+  
         
-           @Entity
-           public class BookItem extends Book{
-             @Id
-             private long bookItemId;
-             private boolean isLost;
-            // constructor, getters, setters 
-           }
+               @Entity
+               public class BookItem extends Book{
+               @Id
+               private long bookItemId;
+               private boolean isLost;
+               // constructor, getters, setters 
+               }
 
-   - JPQL : [Java Persistence/JPQL](https://en.wikibooks.org/wiki/Java_Persistence/JPQL)  
-   - DTO, Data Transfer Object :
-     - **Data Transfer Object** [DTO](https://en.wikipedia.org/wiki/Data_transfer_object) _is an object that carries data between processes._ 
-     - [Martin Fowlwer's article](https://martinfowler.com/eaaCatalog/dataTransferObject.html) 
-   - Create QR
-   - Study [inherence and JPA](https://github.com/AlbertProfe/cifojava2022-6/wiki) 
    - UML back-end, done by [draw.io](https://docs.spring.io/spring-integration/api/org/springframework/integration/util/UUIDConverter.html)
      - _Tentative_ draft-UML to study and to start working:
 
