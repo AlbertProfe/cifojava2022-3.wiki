@@ -63,7 +63,8 @@ Welcome to the cifojava2022-3 wiki!
    - DTO, Data Transfer Object :
      - **Data Transfer Object** [DTO](https://en.wikipedia.org/wiki/Data_transfer_object) _is an object that carries data between processes._ 
      - [Martin Fowlwer's article](https://martinfowler.com/eaaCatalog/dataTransferObject.html) 
-   - Create QR 
+   - Create QR
+   - Study [inherence and JPA](https://github.com/AlbertProfe/cifojava2022-6/wiki) 
    - UML back-end, done by [draw.io](https://docs.spring.io/spring-integration/api/org/springframework/integration/util/UUIDConverter.html)
      - _Tentative_ draft-UML to study and to start working:
 
