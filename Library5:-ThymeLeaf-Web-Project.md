@@ -86,9 +86,9 @@ Welcome to the cifojava2022-3 wiki!
         
          ![ThymeLeaf](https://drive.google.com/uc?id=1ee2WD8t2M0virW9wkB7gn-lYhQgFz1ox)
 
-   - [version 3.3]() : update (3/3)
-      -  `@PostMapping("/replaceBook/{idFromView}")`
-         `public String replaceBook(@PathVariable("idFromView") Long id, Book book){`
+- [version 3.3]() : update (3/3)
+   -  `@PostMapping("/replaceBook/{idFromView}")`
+       `public String replaceBook(@PathVariable("idFromView") Long id, Book book){`
             `//`
             `Optional<Book> bookFound = bookService.findBookById(id);`
             `if (bookFound.isPresent()) {`
