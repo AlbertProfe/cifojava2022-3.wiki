@@ -99,3 +99,13 @@ Welcome to the cifojava2022-3 wiki!
          `}`
 
          ![ThymeLeaf](https://drive.google.com/uc?id=1-GbNUCR54BkGlxItiW0g5hLO1CDXFwsp)
+    - Most Thymeleaf attributes allow their values to be set as or containing expressions, which we will call Standard Expressions because of the dialects they are used in. These can be of five types:
+
+      - ${...} : Variable expressions.
+      - *{...} : Selection expressions.
+      - #{...} : Message (i18n) expressions.
+      - @{...} : Link (URL) expressions.
+      - ~{...} : Fragment expressions.
+
+
+         ![ThymeLeaf](https://drive.google.com/uc?id=1SP5M245fitQk_i_H-4uqDFwj5nXx6ttx)
