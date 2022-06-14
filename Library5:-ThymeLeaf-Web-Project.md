@@ -74,13 +74,16 @@ Welcome to the cifojava2022-3 wiki!
    - `th:href = "@{updateBook(bookIdFromView=${book.bookId})}" `
    -  `@RequestMapping("/updateBook")`
       `public String updateBook(@RequestParam("bookIdFromView") Long id, Model model) {}`
+
+         ![ThymeLeaf](https://drive.google.com/uc?id=1StayhPWwlnsXFf2LIIghEu6EOhVw1e5z)
+
    -   `return "updateBook.html";`
    -  `<form action="#"`
         `th:action="@{replaceBook/{idFromView}(idFromView=${bookfromController.bookId})}"`
         `th:object="${bookfromController}" method="post">`
 
         
-         ![ThymeLeaf](https://drive.google.com/uc?id=1StayhPWwlnsXFf2LIIghEu6EOhVw1e5z)
+        
          ![ThymeLeaf](https://drive.google.com/uc?id=1ee2WD8t2M0virW9wkB7gn-lYhQgFz1ox)
 
  - [version 3.3]() : update (3/3)
