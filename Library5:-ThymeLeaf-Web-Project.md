@@ -71,4 +71,12 @@ Welcome to the cifojava2022-3 wiki!
 
 - [version 3.1](https://github.com/AlbertProfe/cifojava2022-3/tree/e051e245cb85d61b3856ef8eb5064ae09bbf6071/library5) :update 1/3
 - [version 3.2](https://github.com/AlbertProfe/cifojava2022-3/tree/73dfce762a81ca82938a2a27423930eb4817c113/library5) : update 2/3
+   - `th:href = "@{updateBook(bookIdFromView=${book.bookId})}" `
+   -  `@RequestMapping("/updateBook")`
+      `public String updateBook(@RequestParam("bookIdFromView") Long id, Model model) {}`
+   -   `return "updateBook.html";`
+   -  `<form action="#"`
+        `th:action="@{replaceBook/{idFromView}(idFromView=${bookfromController.bookId})}"`
+        `th:object="${bookfromController}" method="post">`
+   
   
