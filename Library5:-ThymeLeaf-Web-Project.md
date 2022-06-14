@@ -78,5 +78,7 @@ Welcome to the cifojava2022-3 wiki!
    -  `<form action="#"`
         `th:action="@{replaceBook/{idFromView}(idFromView=${bookfromController.bookId})}"`
         `th:object="${bookfromController}" method="post">`
-   
-  
+
+        
+         ![ThymeLeaf](https://drive.google.com/uc?id=1StayhPWwlnsXFf2LIIghEu6EOhVw1e5z)
+ 
