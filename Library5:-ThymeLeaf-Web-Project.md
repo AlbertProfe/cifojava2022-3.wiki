@@ -38,7 +38,7 @@ Welcome to the cifojava2022-3 wiki!
       
      - How to write `th:`
 
-        ![ThymeLeaf how TH: works (2/2)](https://drive.google.com/uc?id=1A6CldURgg_uUl7MV-0-vmHwxIlsx94VJ)
+        ![ThymeLeaf how TH: works (1/2)](https://drive.google.com/uc?id=1A6CldURgg_uUl7MV-0-vmHwxIlsx94VJ)
 
 
 
