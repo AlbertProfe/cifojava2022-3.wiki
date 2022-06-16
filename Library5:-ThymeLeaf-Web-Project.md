@@ -67,7 +67,7 @@ Welcome to the cifojava2022-3 wiki!
 
      - Create, Read and Update
 
-         ![ThymeLeaf each](https://drive.google.com/uc?id=1hy5liJHH9Bm6prp6XS6Y__bYXGrQ4_C2)
+         ![ThymeLeaf map flow (1/4)](https://drive.google.com/uc?id=1hy5liJHH9Bm6prp6XS6Y__bYXGrQ4_C2)
 
 - [version 3.1](https://github.com/AlbertProfe/cifojava2022-3/tree/e051e245cb85d61b3856ef8eb5064ae09bbf6071/library5) : update (1/3)
 - [version 3.2](https://github.com/AlbertProfe/cifojava2022-3/tree/73dfce762a81ca82938a2a27423930eb4817c113/library5) : update (2/3)
@@ -75,7 +75,7 @@ Welcome to the cifojava2022-3 wiki!
    -  `@RequestMapping("/updateBook")`
       `public String updateBook(@RequestParam("bookIdFromView") Long id, Model model) {}`
 
-         ![ThymeLeaf map flow (1/3)](https://drive.google.com/uc?id=1StayhPWwlnsXFf2LIIghEu6EOhVw1e5z)
+         ![ThymeLeaf map flow (2/4)](https://drive.google.com/uc?id=1StayhPWwlnsXFf2LIIghEu6EOhVw1e5z)
 
    -   `return "updateBook.html";`
    -  `<form action="#"`
@@ -84,7 +84,7 @@ Welcome to the cifojava2022-3 wiki!
 
         
         
-         ![ThymeLeaf map flow (2/3)](https://drive.google.com/uc?id=1ee2WD8t2M0virW9wkB7gn-lYhQgFz1ox)
+         ![ThymeLeaf map flow (3/4)](https://drive.google.com/uc?id=1ee2WD8t2M0virW9wkB7gn-lYhQgFz1ox)
 
 - [version 3.3](https://github.com/AlbertProfe/cifojava2022-3/tree/5c8a6e470aff69db84ca29799a2aec73866983fe/library5) : update (3/3)
    -  `@PostMapping("/replaceBook/{idFromView}")`
@@ -98,7 +98,7 @@ Welcome to the cifojava2022-3 wiki!
 
          `}`
 
-         ![ThymeLeaf map flow (3/3)](https://drive.google.com/uc?id=1-GbNUCR54BkGlxItiW0g5hLO1CDXFwsp)
+         ![ThymeLeaf map flow (4/4)](https://drive.google.com/uc?id=1-GbNUCR54BkGlxItiW0g5hLO1CDXFwsp)
 
     - Most Thymeleaf attributes allow their values to be set as or containing expressions, which we will call Standard Expressions because of the dialects they are used in. These can be of five types:
 
