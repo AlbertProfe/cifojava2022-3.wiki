@@ -57,9 +57,11 @@ Welcome to the cifojava2022-3 wiki!
    - some basic refactoring 
    - What exactly does Chrome render? And what does Thymeleaf do? 
      - Chrome dev inspector
+
         ![Chrome dev inspector](https://drive.google.com/uc?id=1ieF6e5gnDVTyVUAzlUtwBZrB3uxLA7-T)
 
-     - ThymeLeaf
+     - ThymeLeaf Inspector Google Renderized 
+
         ![ThymeLeaf Inspector Google Renderized html](https://drive.google.com/uc?id=1rjEWoRUchDfAb5z1YO7ES0_SR_1fhOP9)
 
 - [version 3.0](https://github.com/AlbertProfe/cifojava2022-3/tree/e9a13f1b5b41774afb8e0b259a939c11ff84ff80) : Commit #2 : v3.0 read, create and delete with THYMELEAF and W3.CSS
