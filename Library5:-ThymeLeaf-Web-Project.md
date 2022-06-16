@@ -38,7 +38,7 @@ Welcome to the cifojava2022-3 wiki!
       
      - How to write `th:`
 
-        ![ThymeLeaf](https://drive.google.com/uc?id=1A6CldURgg_uUl7MV-0-vmHwxIlsx94VJ)
+        ![ThymeLeaf how TH: works (2/2)](https://drive.google.com/uc?id=1A6CldURgg_uUl7MV-0-vmHwxIlsx94VJ)
 
 
 
@@ -75,7 +75,7 @@ Welcome to the cifojava2022-3 wiki!
    -  `@RequestMapping("/updateBook")`
       `public String updateBook(@RequestParam("bookIdFromView") Long id, Model model) {}`
 
-         ![ThymeLeaf](https://drive.google.com/uc?id=1StayhPWwlnsXFf2LIIghEu6EOhVw1e5z)
+         ![ThymeLeaf map flow](https://drive.google.com/uc?id=1StayhPWwlnsXFf2LIIghEu6EOhVw1e5z)
 
    -   `return "updateBook.html";`
    -  `<form action="#"`
@@ -108,4 +108,4 @@ Welcome to the cifojava2022-3 wiki!
       - ~{...} : Fragment expressions.
 
 
-         ![ThymeLeaf](https://drive.google.com/uc?id=1SP5M245fitQk_i_H-4uqDFwj5nXx6ttx)
+         ![ThymeLeaf how TH: works (2/2)](https://drive.google.com/uc?id=1SP5M245fitQk_i_H-4uqDFwj5nXx6ttx)
