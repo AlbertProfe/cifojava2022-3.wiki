@@ -60,14 +60,14 @@ Welcome to the cifojava2022-3 wiki!
         ![Chrome dev inspector](https://drive.google.com/uc?id=1ieF6e5gnDVTyVUAzlUtwBZrB3uxLA7-T)
 
      - ThymeLeaf
-        ![ThymeLeaf](https://drive.google.com/uc?id=1rjEWoRUchDfAb5z1YO7ES0_SR_1fhOP9)
+        ![ThymeLeaf Inspector Google Renderized html](https://drive.google.com/uc?id=1rjEWoRUchDfAb5z1YO7ES0_SR_1fhOP9)
 
 - [version 3.0](https://github.com/AlbertProfe/cifojava2022-3/tree/e9a13f1b5b41774afb8e0b259a939c11ff84ff80) : Commit #2 : v3.0 read, create and delete with THYMELEAF and W3.CSS
 
 
      - Create, Read and Update
 
-         ![ThymeLeaf](https://drive.google.com/uc?id=1hy5liJHH9Bm6prp6XS6Y__bYXGrQ4_C2)
+         ![ThymeLeaf each](https://drive.google.com/uc?id=1hy5liJHH9Bm6prp6XS6Y__bYXGrQ4_C2)
 
 - [version 3.1](https://github.com/AlbertProfe/cifojava2022-3/tree/e051e245cb85d61b3856ef8eb5064ae09bbf6071/library5) : update (1/3)
 - [version 3.2](https://github.com/AlbertProfe/cifojava2022-3/tree/73dfce762a81ca82938a2a27423930eb4817c113/library5) : update (2/3)
@@ -75,7 +75,7 @@ Welcome to the cifojava2022-3 wiki!
    -  `@RequestMapping("/updateBook")`
       `public String updateBook(@RequestParam("bookIdFromView") Long id, Model model) {}`
 
-         ![ThymeLeaf map flow](https://drive.google.com/uc?id=1StayhPWwlnsXFf2LIIghEu6EOhVw1e5z)
+         ![ThymeLeaf map flow (1/2)](https://drive.google.com/uc?id=1StayhPWwlnsXFf2LIIghEu6EOhVw1e5z)
 
    -   `return "updateBook.html";`
    -  `<form action="#"`
@@ -84,7 +84,7 @@ Welcome to the cifojava2022-3 wiki!
 
         
         
-         ![ThymeLeaf](https://drive.google.com/uc?id=1ee2WD8t2M0virW9wkB7gn-lYhQgFz1ox)
+         ![ThymeLeaf map flow (1/2)](https://drive.google.com/uc?id=1ee2WD8t2M0virW9wkB7gn-lYhQgFz1ox)
 
 - [version 3.3](https://github.com/AlbertProfe/cifojava2022-3/tree/5c8a6e470aff69db84ca29799a2aec73866983fe/library5) : update (3/3)
    -  `@PostMapping("/replaceBook/{idFromView}")`
