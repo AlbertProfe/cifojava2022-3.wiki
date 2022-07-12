@@ -28,7 +28,13 @@ Welcome to the cifojava2022-3 wiki!
            //public interface BookRepository extends CrudRepository <Book, Long> {
            public interface BookRepository extends PagingAndSortingRepository<Book, Long> {
            }
-           
+
+
+           //CRUD: read
+           @GetMapping("books")
+           public Page bookPageable(Pageable pageable) {
+           return bookRepository.findAll(pageable);
+           }          
     
      
         ![Crud vs PagingAndSorting](https://1.bp.blogspot.com/-3fmc40FtehA/XRhPm1VUEpI/AAAAAAAAGKQ/tj082RmNX0k0WpUo9gKToN7tKr5i4uJigCLcBGAs/s1600/spring-data-jpa-diagram.png)
