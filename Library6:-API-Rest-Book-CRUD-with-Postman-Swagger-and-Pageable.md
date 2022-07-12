@@ -55,3 +55,5 @@ Welcome to the cifojava2022-3 wiki!
      order by column [author, descending], then order by column [title, ascending] & pagination [page=0, size=20] **(default)**
    - `/api/books?page=1&size=5&sort=author,desc&sort=title,asc`
       order by column [author, descending], then order by column [title, ascending] & pagination [page=1, size=5] 
+    
+    [Images PagingAndSorting](https://drive.google.com/drive/folders/1uARI3Vdla5H6Iqe5J65u0Xi8XxNUz02Z?usp=sharing)
