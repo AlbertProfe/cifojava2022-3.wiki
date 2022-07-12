@@ -10,6 +10,7 @@ Welcome to the cifojava2022-3 wiki!
 |  Library3  | Server | Library-Book `@ManyToMany` `@OneToOne` `CRUD` | [Done](https://github.com/AlbertProfe/cifojava2022-3/wiki/Library3:-API-Rest-Library-Book-@ManyToMany-@OneToOne-CRUD-with-Swagger) |
 |  **Library4**  | **Server-Rest** | **API Rest Library-Book-Author `@ManyToMany` `@OneToMany` `CRUD` with Swagger and Inherence** | **[Pending]()** |
 |  Library5  | Server-Web | `ThymeLeaf` Web Project | [Done](https://github.com/AlbertProfe/cifojava2022-3/tree/master/library5) |
+|  Library6  | Server-Web |  API Rest Book `CRUD` with `Pageable` | [Done]() |
 
 
 
