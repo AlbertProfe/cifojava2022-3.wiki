@@ -43,7 +43,7 @@ Welcome to the cifojava2022-3 wiki!
 
 ## Versions
  
-- [version 1.0]() : basic project from `library1` with `Pageable`
+- [version 1.0](https://github.com/AlbertProfe/cifojava2022-3/tree/90d819e54ebbd95d85243ef74040638798bb1b62/library6) : basic project from `library1` with `Pageable`
 
    - `http://localhost:8080/api/books?size=2`
       pagination [page=0, size=2] 
