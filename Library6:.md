@@ -1,0 +1,47 @@
+Welcome to the cifojava2022-3 wiki!
+
+# Spring Boot Projects: Library5
+
+## Base project
+
+- Base project:
+  - @Entity `book` and `List<Book>`
+  - POM
+  - ThymeLeaf dependency
+
+- To work from base-project
+  - DataBase H2: `Library2`
+    -  [First-time CREATE DDL](https://drive.google.com/file/d/1G5kxJpUKaL1lHpwez_w8_nCIqF68WVLx/view) : First-time CREATE DDL option (after that `UPDATE`) in `application.properties`
+  - Application.properties
+  - Command Line Runner with methods to test
+  - @Service, @CrudRepository JPA 2.0, @Component
+  - @Test JUnit Jupiter 
+
+## New tools
+
+  - ThymeLeaf `Templates Engine`
+    - Most Thymeleaf **attributes allow their values to be set as or containing expressions**, which we will call Standard Expressions because of the dialects they are used in. These can be of five types:
+
+           ${...} : Variable expressions.
+           *{...} : Selection expressions.
+           #{...} : Message (i18n) expressions.
+           @{...} : Link (URL) expressions.
+           ~{...} : Fragment expressions.
+
+     - Attributes `th:`
+
+           message: <p th:text="#{msg.welcome}">Welcome everyone!</p>
+           list: <li th:each="book : ${books}" th:text="${book.title}">En las Orillas del Sar</li>
+           link: <form th:action="@{/createOrder}">
+           action: <input type="button" th:value**="#{form.submit}" />
+           path: `<a th:href="@{/admin/users}">` 
+      
+     - How to write `th:`
+
+        ![ThymeLeaf how TH: works (1/2)](https://drive.google.com/uc?id=1A6CldURgg_uUl7MV-0-vmHwxIlsx94VJ)
+
+
+
+## Versions
+
+- [version 1.0](https://github.com/AlbertProfe/cifojava2022-3/tree/cbc8ee8d6302cca40b850bcaf7c45f1a9fd45a4d) : basic project from `library`
