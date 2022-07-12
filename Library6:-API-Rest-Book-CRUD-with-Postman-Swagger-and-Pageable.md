@@ -1,47 +1,40 @@
 Welcome to the cifojava2022-3 wiki!
 
-# Spring Boot Projects: Library5
+# Spring Boot Projects: Library6
 
 ## Base project
 
 - Base project:
   - @Entity `book` and `List<Book>`
   - POM
-  - ThymeLeaf dependency
+  - @RestController
 
 - To work from base-project
   - DataBase H2: `Library2`
     -  [First-time CREATE DDL](https://drive.google.com/file/d/1G5kxJpUKaL1lHpwez_w8_nCIqF68WVLx/view) : First-time CREATE DDL option (after that `UPDATE`) in `application.properties`
   - Application.properties
-  - Command Line Runner with methods to test
-  - @Service, @CrudRepository JPA 2.0, @Component
+  - Command Line Runner with methods to test (`Java Faker`)
+  - @CrudRepository JPA 2.0, @Component
   - @Test JUnit Jupiter 
 
 ## New tools
 
-  - ThymeLeaf `Templates Engine`
-    - Most Thymeleaf **attributes allow their values to be set as or containing expressions**, which we will call Standard Expressions because of the dialects they are used in. These can be of five types:
+  - `Interface PagingAndSortingRepository<T,ID>`: [class](https://docs.spring.io/spring-data/commons/docs/current/api/org/springframework/data/repository/PagingAndSortingRepository.html)
+    -  [CrudRepository](http://static.springsource.org/spring-data/data-commons/docs/current/api/org/springframework/data/repository/CrudRepository.html) mainly provides CRUD functions, if any doubt, **use this @Repository**
+    - [PagingAndSortingRepository](http://static.springsource.org/spring-data/data-commons/docs/current/api/org/springframework/data/repository/PagingAndSortingRepository.html) provides methods to do **pagination and sorting records** (extends CrudRepository).
+    - [JpaRepository](http://static.springsource.org/spring-data/data-jpa/docs/current/api/org/springframework/data/jpa/repository/JpaRepository.html) provides some JPA-related methods such as flushing the persistence context and deleting records in a batch.
 
-           ${...} : Variable expressions.
-           *{...} : Selection expressions.
-           #{...} : Message (i18n) expressions.
-           @{...} : Link (URL) expressions.
-           ~{...} : Fragment expressions.
-
-     - Attributes `th:`
-
-           message: <p th:text="#{msg.welcome}">Welcome everyone!</p>
-           list: <li th:each="book : ${books}" th:text="${book.title}">En las Orillas del Sar</li>
-           link: <form th:action="@{/createOrder}">
-           action: <input type="button" th:value**="#{form.submit}" />
-           path: `<a th:href="@{/admin/users}">` 
-      
-     - How to write `th:`
-
-        ![ThymeLeaf how TH: works (1/2)](https://drive.google.com/uc?id=1A6CldURgg_uUl7MV-0-vmHwxIlsx94VJ)
+           @Repository
+           //public interface BookRepository extends CrudRepository <Book, Long> {
+           public interface BookRepository extends PagingAndSortingRepository<Book, Long> {
+           }
+           
+    
+     
+        ![Crud vs PagingAndSorting](https://1.bp.blogspot.com/-3fmc40FtehA/XRhPm1VUEpI/AAAAAAAAGKQ/tj082RmNX0k0WpUo9gKToN7tKr5i4uJigCLcBGAs/s1600/spring-data-jpa-diagram.png)
 
 
 
 ## Versions
-
-- [version 1.0](https://github.com/AlbertProfe/cifojava2022-3/tree/cbc8ee8d6302cca40b850bcaf7c45f1a9fd45a4d) : basic project from `library`
+ 
+- [version 1.0]() : basic project from `library1` with `Pageable`
