@@ -22,7 +22,7 @@ Welcome to the cifojava2022-3 wiki!
   - `Interface PagingAndSortingRepository<T,ID>`: [class](https://docs.spring.io/spring-data/commons/docs/current/api/org/springframework/data/repository/PagingAndSortingRepository.html)
     -  [CrudRepository](http://static.springsource.org/spring-data/data-commons/docs/current/api/org/springframework/data/repository/CrudRepository.html) mainly provides CRUD functions, if any doubt, **use this @Repository**
     - [PagingAndSortingRepository](http://static.springsource.org/spring-data/data-commons/docs/current/api/org/springframework/data/repository/PagingAndSortingRepository.html) provides methods to do **pagination and sorting records** (extends CrudRepository).
-    - [JpaRepository](http://static.springsource.org/spring-data/data-jpa/docs/current/api/org/springframework/data/jpa/repository/JpaRepository.html) provides some JPA-related methods such as flushing the persistence context and deleting records in a batch.
+    - [JpaRepository](http://static.springsource.org/spring-data/data-jpa/docs/current/api/org/springframework/data/jpa/repository/JpaRepository.html) provides some JPA-related methods such as _flushing the persistence context_ and deleting records in a **batch**.
 
            @Repository
            //public interface BookRepository extends CrudRepository <Book, Long> {
