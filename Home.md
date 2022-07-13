@@ -13,7 +13,7 @@ Welcome to the cifojava2022-3 wiki!
 |  Library6  | Server-Web |  API Rest Book `CRUD` with Postman/Swagger and `Pageable` | [Done](https://github.com/AlbertProfe/cifojava2022-3/tree/90d819e54ebbd95d85243ef74040638798bb1b62/library6) |
 
 
-
+***
 
 ## (0) Basic Spring Boot project
 <details>
@@ -98,6 +98,15 @@ Welcome to the cifojava2022-3 wiki!
   - @Controller instead of @RestController
 </details>
 
+## (6) `ThymeLeaf` Rest Web Project with Pagination
+<details>
+<summary>Library6</summary>
 
-***
+- Base project:
+  - Library
+  - Templates **HTML** Thymeleaf, `Templates Engine`
+  - @RestController
+  - Pagination and Sorting 
+</details>
+
 
