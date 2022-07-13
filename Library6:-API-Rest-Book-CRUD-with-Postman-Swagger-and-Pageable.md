@@ -57,3 +57,34 @@ Welcome to the cifojava2022-3 wiki!
       order by column [author, descending], then order by column [title, ascending] & pagination [page=1, size=5] 
     
     [Images PagingAndSorting](https://drive.google.com/drive/folders/1uARI3Vdla5H6Iqe5J65u0Xi8XxNUz02Z?usp=sharing)
+
+ 
+- [version 2.0](https://github.com/AlbertProfe/cifojava2022-3/tree/4feab444fc12588e3d81bc2c7957e62a220eeec2/library6) : basic project from `library1` with `Pageable` and Thymeleaf, @Service and @Controller for TH html :
+
+          public Page<Book> findPaginated(int pageNo, int pageSize) {
+             Pageable pageable = PageRequest.of(pageNo - 1, pageSize);
+             return bookRepository.findAll(pageable);
+          }
+
+
+
+         @GetMapping("/page/{pageNo}")
+         public String booksPaginated(@PathVariable(value = "pageNo") int pageNo, Model model) {
+
+           int pageSize = 10;
+
+           Page<Book> page = bookService.findPaginated(pageNo, pageSize);
+           List<Book> listBooks = page.getContent();
+
+           model.addAttribute("currentPage", pageNo);
+           model.addAttribute("totalPages", page.getTotalPages());
+           model.addAttribute("totalItems", page.getTotalElements());
+           model.addAttribute("listBooks", listBooks);
+
+           return "books";
+        }
+
+
+
+![Pagination HTML TH](https://drive.google.com/uc?id=1pF2yR2U6ilfQ5WYqEG0faNfIS5JXt_EM)
+
