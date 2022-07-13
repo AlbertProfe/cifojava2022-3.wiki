@@ -98,7 +98,7 @@ Welcome to the cifojava2022-3 wiki!
   - @Controller instead of @RestController
 </details>
 
-## (6) `ThymeLeaf` Rest Web Project with Pagination
+## (6) `Pagination` ThymeLeaf-Rest Web Project 
 <details>
 <summary>Library6</summary>
 
