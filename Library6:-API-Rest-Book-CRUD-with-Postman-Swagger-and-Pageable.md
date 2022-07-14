@@ -61,12 +61,14 @@ Welcome to the cifojava2022-3 wiki!
  
 - [version 2.0](https://github.com/AlbertProfe/cifojava2022-3/tree/4feab444fc12588e3d81bc2c7957e62a220eeec2/library6) : basic project from `library1` with `Pageable` and Thymeleaf, @Service and @Controller for TH html :
 
+   - @Service `findPaginated(int pageNo, int pageSize)`
+
           public Page<Book> findPaginated(int pageNo, int pageSize) {
              Pageable pageable = PageRequest.of(pageNo - 1, pageSize);
              return bookRepository.findAll(pageable);
           }
 
-
+   - @Controller  `booksPaginated(@PathVariable(value = "pageNo")`
 
          @GetMapping("/page/{pageNo}")
          public String booksPaginated(@PathVariable(value = "pageNo") int pageNo, Model model) {
