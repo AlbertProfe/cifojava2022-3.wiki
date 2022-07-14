@@ -93,3 +93,43 @@ Welcome to the cifojava2022-3 wiki!
 
 
 - [version 2.1](https://github.com/AlbertProfe/cifojava2022-3/tree/4feab444fc12588e3d81bc2c7957e62a220eeec2/library6) : minor changes in TH:
+
+           <div th:if="${totalPages > 1}">
+
+            <!-- qty total books -->
+            <div>
+                Total Rows: [[${totalItems}]]
+            </div>
+
+            <!-- render all LINKS TO Controller -->
+            <!-- we wil not render the LINK of the page we are -->
+            <div>
+                <span th:each="i: ${#numbers.sequence(1, totalPages)}">
+                <a th:if="${currentPage != i}" th:href="@{'/page/' + ${i}}">[[${i}]]</a>
+                <span th:unless="${currentPage != i}">[[${i}]]</span>&nbsp;
+                </span>
+            </div>
+
+           <!-- link to PREVIOUS PAGE -->
+           <div>
+                <a th:if="${currentPage < totalPages}" th:href="@{'/page/' + ${currentPage - 1}}">Previous</a>
+                <span th:unless="${currentPage < totalPages}">Previous</span>
+           </div>
+
+           <!-- link to NEXT PAGE -->
+            <div>
+                <a th:if="${currentPage < totalPages}" th:href="@{'/page/' + ${currentPage + 1}}">Next</a>
+                <span th:unless="${currentPage < totalPages}">Next</span>
+            </div>
+
+            <!-- link to LAST PAGE -->
+            <div>
+                <a th:if="${currentPage < totalPages}" th:href="@{'/page/' + ${totalPages}}">Last</a>
+                <span th:unless="${currentPage < totalPages}">Last</span>
+            </div>
+
+            <!-- link to FIRST PAGE -->
+            <div>
+                <a th:href="@{'/page/' + 1}">First Page</a>
+            </div>
+            </div>
