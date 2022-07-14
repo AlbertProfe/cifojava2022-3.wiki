@@ -22,7 +22,7 @@ Welcome to the cifojava2022-3 wiki!
   - Seurity:
     - `Inject` from `@Value{$(password)}` into java class, DynamoDB example: [linlk](https://github.com/AlbertProfe/cifojava2022-5/tree/7934e2e8e9de9250c17cbb38d5911e37e8ce5eca/library12)
     - [Vault](https://spring.io/guides/gs/vault-config/) is a secrets management system allowing you to store sensitive data which is encrypted at rest. It’s ideal to store sensitive configuration details such as passwords, encryption keys, API keys.
-    - Encryption with `java BCrypt`: [link](https://docs.spring.io/spring-security/site/docs/current/api/org/springframework/security/crypto/bcrypt/BCrypt.html)
+    - Encryption with `java BCrypt`: [link](https://docs.spring.io/spring-security/site/docs/current/api/org/springframework/security/crypto/bcrypt/BCrypt.html), [project](https://github.com/AlbertProfe/cifojava2022-5/wiki/Library11-:-Web-Spring-Boot-Project-Thyemleaf-Security-Password-BCrypt)
     - Environment variables Heroku: [link](https://devcenter.heroku.com/articles/config-vars)
   - `Interface PagingAndSortingRepository<T,ID>`: [class](https://docs.spring.io/spring-data/commons/docs/current/api/org/springframework/data/repository/PagingAndSortingRepository.html)
     -  [CrudRepository](http://static.springsource.org/spring-data/data-commons/docs/current/api/org/springframework/data/repository/CrudRepository.html) mainly provides CRUD functions, if any doubt, **use this @Repository**
