@@ -92,7 +92,7 @@ Welcome to the cifojava2022-3 wiki!
 ![Pagination HTML TH](https://drive.google.com/uc?id=1pF2yR2U6ilfQ5WYqEG0faNfIS5JXt_EM)
 
 
-- [version 2.1](https://github.com/AlbertProfe/cifojava2022-3/tree/4feab444fc12588e3d81bc2c7957e62a220eeec2/library6) : minor changes in TH:
+- [version 2.1 and 2.2](https://github.com/AlbertProfe/cifojava2022-3/tree/4feab444fc12588e3d81bc2c7957e62a220eeec2/library6) : minor changes in TH: **and security**
 
            <div th:if="${totalPages > 1}">
 
