@@ -135,6 +135,6 @@ Welcome to the cifojava2022-3 wiki!
             </div>
 
    - [application.properties](https://github.com/AlbertProfe/cifojava2022-3/blob/0b15d01c098821f07cf4c8f7a10828ef5080bdb7/library6/src/main/resources/application.properties) 
-   - Heroku **Config Vars** 
+   - Heroku **Config Vars**, [Configuration and Config Vars](https://devcenter.heroku.com/articles/config-vars) : a **single app always runs in [multiple environments](https://devcenter.heroku.com/articles/multiple-environments), including at least on your development machine** and in production on Heroku. An open-source app might be deployed to hundreds of different environments.
 
-      ![Pagination HTML TH](https://drive.google.com/uc?id=1eZJ-ivU47NW47lJMrQfWqU3nOkoto1c8)
+        ![heorku](https://drive.google.com/uc?id=17jhSU9RJGhrv1ahFOAAT6Bh703DETOXp)
